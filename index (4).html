@@ -1,0 +1,1848 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101321">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="SALIH AI — مساعد ذكاء اصطناعي محلي للمعرفة والبرمجة وصناعة الألعاب">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <title>SALIH AI v3.3.0</title>
+  <style>
+:root{--bg:#0b0e18;--panel:#111626;--panel2:#171e31;--line:#283149;--text:#eef2ff;--muted:#9ba6c1;--purple:#8b7cff;--cyan:#5ed6d1;--good:#4fca99;--danger:#ff7777}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 55% -25%,#22264a 0,transparent 55%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}.app-shell{display:flex;min-height:100vh}.sidebar{width:270px;flex:0 0 270px;background:rgba(12,16,29,.94);border-left:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;min-height:100vh}.brand{display:flex;align-items:center;gap:12px;padding:4px 5px 23px}.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#8c7dff,#45c7ca);display:grid;place-items:center;color:#fff;font-size:23px;font-weight:900;box-shadow:0 8px 25px #6256c64a}.brand strong{display:block;letter-spacing:1.4px;font-size:15px}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.primary,.secondary,.small-btn,.icon-btn,.nav-tab,.send-btn{border:0;cursor:pointer;font:inherit;transition:.18s ease}.primary{background:linear-gradient(120deg,#766bf2,#5c91ed);color:white;border-radius:12px;padding:12px 15px;font-weight:750}.primary:hover,.send-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.new-chat{width:100%;margin-bottom:22px}.nav-tabs{display:grid;gap:7px}.nav-tab{text-align:right;background:transparent;color:var(--muted);border-radius:10px;padding:11px 12px}.nav-tab:hover,.nav-tab.active{background:#202741;color:white}.side-heading{font-size:11px;color:#73809e;margin:24px 8px 9px}.conversation-list{display:grid;gap:5px;overflow:auto;max-height:45vh}.conversation-item{background:transparent;border:1px solid transparent;color:#c9d1e6;text-align:right;padding:10px;border-radius:9px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.conversation-item:hover,.conversation-item.active{background:#171f34;border-color:#293450}.muted,.empty-side{color:var(--muted);font-size:12px;padding:10px}.sidebar-bottom{margin-top:auto;border-top:1px solid var(--line);padding:16px 7px 0;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px}.status-dot{width:8px;height:8px;background:#e0a54c;border-radius:50%;box-shadow:0 0 12px currentColor}.status-dot.online{background:var(--good)}.status-dot.offline{background:var(--danger)}.main-area{min-width:0;flex:1;display:flex;flex-direction:column}.topbar{height:72px;border-bottom:1px solid #20283c;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:#0d1120b8;backdrop-filter:blur(12px)}.top-title strong{display:block;font-size:15px}.top-title span{font-size:11px;color:var(--muted)}.top-actions{display:flex;align-items:center;gap:12px}.free-pill{border:1px solid #315b57;color:#85dfc4;background:#14312e66;border-radius:99px;padding:6px 11px;font-size:11px}.icon-btn{background:#1a2236;color:#dbe4ff;border:1px solid #303b58;border-radius:10px;width:38px;height:38px;font-size:17px}.icon-btn:hover{background:#293552}.mobile-menu{display:none}.view{display:none;min-height:0;flex:1}.view.active{display:flex}.chat-layout{width:min(100%,1000px);margin:auto;min-height:calc(100vh - 72px);padding:18px 26px 20px;display:flex;flex-direction:column}.model-row{display:flex;align-items:center;gap:9px;padding-bottom:13px;border-bottom:1px solid #20283a}.model-row label{font-size:11px;color:var(--muted)}select{background:#171f32;color:#e7ecff;border:1px solid #313b55;border-radius:9px;padding:8px 10px;font:inherit;font-size:12px;max-width:210px}.small-btn{background:#212a40;color:#d6def5;border:1px solid #35415f;padding:8px 11px;border-radius:8px;font-size:11px}.small-btn:hover{background:#303b5b}.messages{flex:1;overflow:auto;padding:20px 4px;display:flex;flex-direction:column;gap:18px;min-height:220px}.welcome{margin:auto;text-align:center;max-width:620px;padding:25px 0}.orb{margin:0 auto 18px;width:58px;height:58px;display:grid;place-items:center;border-radius:20px;background:linear-gradient(135deg,#796df5,#45c8c6);font-size:27px;box-shadow:0 0 45px #7366ed44}.welcome h1{font-size:clamp(25px,4vw,36px);margin:0 0 9px}.welcome h1 span{background:linear-gradient(90deg,#9a8dff,#66ded6);background-clip:text;color:transparent}.welcome p{color:var(--muted);margin:0 0 25px}.suggestions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}.suggestions button{background:#151c2d;color:#d3dafa;border:1px solid #303b56;border-radius:12px;padding:11px 14px;cursor:pointer;font:inherit;font-size:12px}.suggestions button:hover{border-color:#8176f5;background:#222744}.message{max-width:88%;display:flex;flex-direction:column;gap:6px;animation:appear .2s ease}.message.user{align-self:flex-start}.message.assistant{align-self:flex-end}.message-head{font-size:10px;color:#8e9bb8;display:flex;gap:8px;align-items:center}.bubble{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;font-size:14px;padding:13px 16px;border-radius:15px}.user .bubble{background:#202b45;border:1px solid #354361;border-bottom-right-radius:4px}.assistant .bubble{background:#121b2b;border:1px solid #29364f;border-bottom-left-radius:4px}.message-tools{display:flex;gap:8px}.message-tools button{background:transparent;color:#9eabd0;border:0;cursor:pointer;font-size:11px}.composer-wrap{padding-top:8px}.composer{border:1px solid #38435f;background:#141b2b;border-radius:17px;padding:11px 13px 8px;box-shadow:0 12px 40px #0003}.composer:focus-within{border-color:#8175f1;box-shadow:0 0 0 3px #8175f122}textarea{font-family:inherit}.composer textarea{width:100%;resize:none;background:transparent;color:var(--text);border:0;outline:0;padding:6px 4px;min-height:39px;max-height:180px;font-size:14px;line-height:1.6}.composer textarea::placeholder{color:#77839e}.composer-actions{display:flex;align-items:center;gap:9px}.composer-hint{margin-right:auto;font-size:10px;color:#73809e}.send-btn{background:linear-gradient(135deg,#8a7cff,#5d9cec);color:#fff;border-radius:11px;width:37px;height:36px;font-size:18px}.disclaimer{text-align:center;color:#687490;font-size:10px;padding-top:9px}.studio-content{width:min(1040px,100%);margin:0 auto;padding:32px 26px 50px}.studio-hero{display:flex;justify-content:space-between;align-items:center;padding:27px 30px;border:1px solid #303858;border-radius:20px;background:linear-gradient(115deg,#1d2241,#142a38);overflow:hidden}.eyebrow{color:#90ddd8;font-size:10px;letter-spacing:2px}.studio-hero h1{margin:9px 0;font-size:clamp(23px,4vw,33px)}.studio-hero p,.template-card p,.section-heading p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}.studio-icon{font-size:54px;color:#a79cff;padding:14px}.template-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:22px 0 33px}.template-card{background:#121a2b;border:1px solid #2b3652;border-radius:17px;padding:20px}.template-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#292b52;font-size:22px}.template-icon.py{background:#243b49}.template-card h3{margin:14px 0 6px}.template-card p{min-height:44px;margin-bottom:15px}.secondary{background:#222d45;color:#e2e9ff;border:1px solid #394766;border-radius:11px;padding:11px 14px;font-weight:650}.section-heading,.editor-head{display:flex;justify-content:space-between;align-items:center}.section-heading h2{font-size:17px;margin:0 0 4px}.count{border:1px solid #394666;border-radius:99px;padding:4px 10px;color:#b2bcda;font-size:11px}.project-list{display:grid;gap:9px;margin-top:15px}.empty-card{padding:22px;text-align:center;background:#111827;border:1px dashed #34405b;border-radius:13px;color:var(--muted);font-size:12px}.project-row{display:flex;align-items:center;gap:12px;padding:13px;background:#121a2a;border:1px solid #283451;border-radius:12px}.project-row .project-name{font-weight:700;font-size:13px}.project-row small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.project-row .open-project{margin-right:auto}.project-editor{margin-top:24px;border:1px solid #2d3854;background:#101726;border-radius:16px;padding:16px}.editor-head{margin-bottom:13px}.editor-head h3{margin:0 0 4px}.editor-head small{color:var(--muted)}.editor-grid{display:grid;grid-template-columns:210px minmax(0,1fr);gap:12px;min-height:330px}.file-list{background:#0c1321;border:1px solid #27324b;border-radius:11px;padding:8px;display:flex;flex-direction:column;gap:5px}.file-item{background:transparent;border:0;border-radius:7px;color:#bfcbe8;text-align:right;padding:9px;cursor:pointer;font-size:12px}.file-item.active,.file-item:hover{background:#202a43}.file-edit{display:flex;flex-direction:column;border:1px solid #293550;border-radius:11px;overflow:hidden}.file-toolbar{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#171f32;color:#cdd7f3;font-size:11px}.editor-language{margin-inline-start:auto;color:#8e9bb8;font-size:10px;border:1px solid #34415f;border-radius:6px;padding:3px 7px;white-space:nowrap}.editor-stage{position:relative;min-height:300px;flex:1;overflow:hidden;background:#0b111e;direction:ltr}.editor-stage textarea{position:absolute;inset:0;width:100%;height:100%;min-height:300px;resize:vertical;background:transparent;color:transparent;-webkit-text-fill-color:transparent;caret-color:#f4f7ff;border:0;outline:0;padding:13px 14px 18px 62px;direction:ltr;text-align:left;white-space:pre;overflow:auto;tab-size:4;font:12px/1.65 ui-monospace,Consolas,monospace;z-index:3}.editor-stage textarea::placeholder{-webkit-text-fill-color:#7885a3;color:#7885a3}.editor-stage textarea::selection{background:#6477bb66}.editor-highlight{position:absolute;inset:0;margin:0;padding:13px 14px 18px 62px;overflow:hidden;pointer-events:none;white-space:pre;tab-size:4;color:#d6e3f3;font:12px/1.65 ui-monospace,Consolas,monospace;z-index:1}.editor-gutter{position:absolute;z-index:2;top:0;bottom:0;left:0;width:49px;padding:13px 9px 18px 0;overflow:hidden;text-align:right;white-space:pre;user-select:none;border-right:1px solid #202b40;background:#0d1524;color:#61708f;font:12px/1.65 ui-monospace,Consolas,monospace}.editor-highlight .tok-keyword{color:#c5a3ff}.editor-highlight .tok-string{color:#a6d99b}.editor-highlight .tok-comment{color:#71819b;font-style:italic}.editor-highlight .tok-number{color:#f0bd82}.editor-highlight .tok-tag{color:#78c9e8}.editor-highlight .tok-function{color:#f0d58c}.editor-highlight .tok-attr{color:#9fc7ff}.editor-highlight .tok-operator{color:#c7d3e8}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#252f49;border:1px solid #46567a;border-radius:12px;padding:11px 16px;color:#fff;font-size:12px;transition:.2s;z-index:20;max-width:90vw;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}button:disabled{opacity:.45;cursor:not-allowed}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:820px){.sidebar{position:fixed;z-index:10;right:0;top:0;bottom:0;transform:translateX(105%);transition:.25s;box-shadow:-15px 0 40px #0006}.sidebar.open{transform:translateX(0)}.mobile-menu{display:block}.topbar{padding:0 14px;gap:10px}.top-title{margin-right:auto}.free-pill{display:none}.chat-layout{padding:14px 12px 14px}.model-row{flex-wrap:wrap}.model-row select{max-width:38vw}.message{max-width:96%}.studio-content{padding:20px 13px 35px}.studio-hero{padding:20px}.editor-grid{grid-template-columns:1fr}.file-list{flex-direction:row;flex-wrap:wrap}.file-item{direction:ltr}.template-grid{gap:10px}.template-card{padding:15px}}
+@media(max-width:520px){.template-grid{grid-template-columns:1fr}.template-card p{min-height:0}.studio-icon{font-size:35px}.top-title span{display:none}.model-row label{font-size:10px}.model-row select{max-width:44vw}.small-btn{padding:8px}.composer-hint{font-size:9px}.project-row{flex-wrap:wrap}.project-row .open-project{margin-right:0}}
+
+.search-toggle.active{background:#174039;border-color:#397d70;color:#a6f1d4;box-shadow:0 0 0 2px #4fca9920}.source-list{margin-top:4px;max-width:100%;border:1px solid #334361;border-radius:12px;background:#101827;padding:8px 11px;color:#b9c7e5}.source-list summary{cursor:pointer;font-size:11px;font-weight:700;color:#8dded4}.source-items{display:grid;gap:8px;margin-top:10px}.source-item{padding:9px;border-radius:9px;background:#151f31;border:1px solid #283752;overflow-wrap:anywhere}.source-item a{color:#b9b0ff;text-decoration:none;font-size:12px;font-weight:700}.source-item a:hover{text-decoration:underline}.source-item small{display:block;margin-top:3px;color:#8291af;font-size:10px}.source-item p{margin:5px 0 0;color:#bac5dc;font-size:11px;line-height:1.6}
+
+/* Coding agent workspace */
+.agent-panel{margin:28px 0 30px;padding:20px;border:1px solid #354365;border-radius:18px;background:linear-gradient(145deg,#151d32,#111a29);box-shadow:0 16px 42px #0002}.agent-panel .section-heading{margin-bottom:15px}.agent-panel .section-heading h2{margin:7px 0 5px;font-size:19px}.agent-mark{font-size:34px;color:#a89dff;padding:8px 14px}.agent-form{display:grid;gap:9px}.agent-form label{font-size:12px;color:#b9c6e4;font-weight:700}.agent-form select{max-width:none;width:100%;font-size:13px;padding:11px}.agent-form textarea{width:100%;min-height:110px;resize:vertical;border:1px solid #34415e;border-radius:12px;background:#0c1422;color:#edf2ff;padding:12px;outline:0;line-height:1.7;font-size:13px}.agent-form textarea:focus{border-color:#8a7cff;box-shadow:0 0 0 3px #8a7cff20}.agent-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px}.agent-hint{font-size:10px;color:#8492b0;line-height:1.6}.agent-plan{margin-top:17px;border:1px solid #35415f;border-radius:13px;background:#0d1523;padding:15px}.agent-plan h3{margin:0 0 8px}.agent-plan>p{font-size:13px;line-height:1.8;color:#cbd5ef}.agent-columns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}.agent-columns strong{font-size:12px;color:#a9b9df}.agent-list{display:grid;gap:7px;margin-top:8px}.agent-list-item{font-size:11px;color:#c9d4ed;border:1px solid #273650;background:#131f32;padding:8px 10px;border-radius:8px;overflow-wrap:anywhere}.agent-list-item b{display:block;color:#a89fff;direction:ltr;text-align:left;font-family:ui-monospace,monospace;font-size:11px;margin-bottom:4px}.overwrite-option{display:flex;align-items:center;gap:8px;margin:14px 0;color:#e1c58b;font-size:11px}.overwrite-option input{accent-color:#8a7cff;width:16px;height:16px}.agent-result{white-space:pre-wrap;margin-top:12px;border:1px solid #33594f;background:#122720;color:#baf0d8;padding:12px;border-radius:10px;font-size:12px;line-height:1.8}.agent-result.error{border-color:#75444b;background:#2b171e;color:#ffbdc5}
+@media(max-width:600px){.agent-panel{padding:14px}.agent-columns{grid-template-columns:1fr}.agent-actions{align-items:stretch;flex-direction:column}.agent-actions button{width:100%}.agent-mark{font-size:25px}}
+
+/* Game Studio · Phase 4 */
+.template-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.template-card{position:relative;overflow:hidden}
+.template-card .primary,.template-card .secondary{width:100%}
+.editor-actions{display:flex;gap:8px;flex-wrap:wrap}
+.game-check-result{margin:0 0 14px;padding:14px;border:1px solid #315b57;background:#102722;border-radius:12px;color:#c3f3df;font-size:12px;line-height:1.7}
+.game-check-result.failed{border-color:#75444b;background:#2b171e;color:#ffd0d5}
+.game-check-result>strong{display:block;font-size:13px;margin-bottom:8px}
+.game-check-list{display:grid;gap:6px;margin-top:8px}
+.game-check-row{display:flex;gap:9px;align-items:flex-start;border-radius:8px;padding:7px 9px;background:#091d1a}
+.game-check-row b{font-size:14px;line-height:1.3}
+.game-check-row.pass b{color:#68e0ad}
+.game-check-row.fail{background:#351b22}
+.game-check-row.fail b{color:#ff8d9a}
+.game-check-warning{margin:9px 0 0;color:#d5c99b;font-size:11px}
+@media(max-width:600px){.template-grid{grid-template-columns:1fr}.editor-head{align-items:flex-start;gap:10px;flex-direction:column}.editor-actions{width:100%}.editor-actions button{flex:1}}
+
+/* Multimodal composer */
+.multimodal-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px 2px;border-top:1px solid #252e45}.attach-label{display:inline-flex;align-items:center;cursor:pointer}.language-label{font-size:11px;color:var(--muted);margin-inline-start:auto}.language-select{padding:6px 8px;font-size:11px;max-width:125px}.attachment-preview{display:flex;gap:8px;flex-wrap:wrap;padding:10px 12px 2px}.attachment-preview-item{display:flex;align-items:center;gap:7px;background:#202943;border:1px solid #35415f;border-radius:10px;padding:5px 7px;max-width:220px;color:#e8edff;font-size:11px}.attachment-preview-item img{width:34px;height:34px;object-fit:cover;border-radius:6px}.attachment-preview-item span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:145px}.attachment-preview-item button{border:0;background:transparent;color:#ffb6b6;font-size:18px;cursor:pointer}.message-attachments{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.attachment-chip{font-size:11px;color:#c5d5ff;border:1px solid #394767;background:#1b2540;padding:5px 9px;border-radius:99px}.composer{overflow:hidden}.composer textarea{width:100%;display:block}.composer-actions{padding-bottom:8px}.multimodal-actions .small-btn{font-size:11px}.multimodal-actions button:disabled{opacity:.6;cursor:wait}
+@media(max-width:640px){.multimodal-actions{gap:6px;padding:8px}.language-label{margin-inline-start:0}.language-select{max-width:100px}.attachment-preview-item{max-width:170px}.attachment-preview-item span{max-width:100px}}
+
+/* Multi-Agent Intelligence · Phase 6 */
+.agents-content{width:min(1080px,100%);margin:0 auto;padding:28px 24px 54px;display:grid;gap:20px;align-content:start}
+.agents-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:25px 28px;border:1px solid #3b3964;border-radius:20px;background:radial-gradient(circle at 18% 20%,#3a306b88,transparent 36%),linear-gradient(115deg,#1b2040,#142c3d)}
+.agents-hero h1{margin:8px 0;font-size:clamp(23px,4vw,34px)}
+.agents-hero p{max-width:760px;color:var(--muted);font-size:12px;line-height:1.8;margin:0}
+.agents-orb{flex:0 0 70px;width:70px;height:70px;display:grid;place-items:center;border-radius:24px;background:linear-gradient(135deg,#8b7cff,#55d4cf);font-size:40px;box-shadow:0 0 50px #7f71ee55}
+.team-panel,.memory-panel,.team-history{padding:20px;border:1px solid #303d5e;border-radius:18px;background:linear-gradient(150deg,#151e31,#101827)}
+.team-panel>.section-heading,.memory-panel>.section-heading,.team-history>.section-heading{margin-bottom:15px}
+.team-panel>label,.memory-form>label{display:block;margin:12px 0 7px;color:#cbd5ed;font-size:12px;font-weight:700}
+.team-panel textarea,.memory-form textarea,.memory-form input{width:100%;border:1px solid #34415e;border-radius:11px;background:#0c1422;color:var(--text);padding:12px;font:inherit;font-size:13px;line-height:1.7;outline:none}
+.team-panel textarea:focus,.memory-form textarea:focus,.memory-form input:focus{border-color:#8a7cff;box-shadow:0 0 0 3px #8a7cff20}
+.team-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.team-options>div,.memory-options>div{display:grid;gap:6px;min-width:0}
+.team-options label,.memory-options label{font-size:11px;color:#aebbd8}
+.team-options select,.memory-options select{max-width:none;width:100%;min-width:0}
+.team-agent-picker{border:1px solid #2d3955;border-radius:13px;padding:13px;background:#0d1523}
+.team-agent-picker>strong{display:block;font-size:12px;margin-bottom:10px;color:#dce5ff}
+.team-agent-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.team-agent-grid label{display:flex;align-items:center;gap:9px;border:1px solid #2d3955;background:#141e31;border-radius:10px;padding:10px;cursor:pointer;min-width:0}
+.team-agent-grid label:has(input:checked){border-color:#766bf2;background:#242344}
+.team-agent-grid input{accent-color:#8b7cff;width:16px;height:16px;flex:0 0 auto}
+.team-agent-grid span{display:grid;gap:3px;min-width:0}
+.team-agent-grid b{font-size:11px;color:#e5eaff}
+.team-agent-grid small{font-size:10px;color:#93a1c0;line-height:1.5}
+.team-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.team-result{margin-top:14px;padding:14px;border:1px solid #36594f;border-radius:13px;background:#10251f;color:#c5f0db;line-height:1.8;font-size:12px;overflow-wrap:anywhere}
+.team-result.error{border-color:#75444b;background:#2b171e;color:#ffd0d5}
+.team-result>strong{display:block;margin-bottom:9px;color:#8ee2bc}
+.team-summary,.team-output pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.85 system-ui,sans-serif;color:inherit;margin:8px 0}
+.team-output{border:1px solid #315248;border-radius:9px;padding:8px 10px;margin-top:8px;background:#122d25}
+.team-output summary{cursor:pointer;font-weight:700;color:#a7e8cc}
+.team-output pre{direction:auto;margin-bottom:0}
+.memory-form{display:grid;gap:7px}
+.memory-options{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px;align-items:end;margin-top:9px}
+.memory-list-wrap{margin-top:21px}
+.memory-list-wrap .section-heading{margin-bottom:10px}
+.memory-list{display:grid;gap:8px;margin-top:9px}
+.memory-item{border:1px solid #2c3b56;background:#111c2d;border-radius:11px;padding:12px}
+.memory-item-head,.memory-item-footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.memory-item-head strong{font-size:12px}
+.memory-item-head small,.memory-item-footer span{font-size:10px;color:#93a2bf}
+.memory-item p{white-space:pre-wrap;line-height:1.7;font-size:12px;color:#c8d4ec;margin:9px 0}
+.danger-btn{border-color:#69404b;color:#ffb9c0}
+.agent-run-list{display:grid;gap:8px;margin-top:12px}
+.agent-run-item{display:grid;gap:5px;text-align:right;border:1px solid #2d3955;background:#121d30;color:#e4eaff;border-radius:10px;padding:11px;cursor:pointer;font:inherit}
+.agent-run-item:hover{border-color:#8175ef;background:#1a2340}
+.agent-run-item strong{font-size:12px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.agent-run-item small{font-size:10px;color:#94a2bf}
+.team-history .section-heading{gap:10px}
+#agentRunDetail{margin-top:12px}
+@media(max-width:760px){.agents-content{padding:18px 13px 35px}.agents-hero{padding:19px}.agents-orb{width:54px;height:54px;flex-basis:54px;font-size:31px;border-radius:18px}.team-options{grid-template-columns:1fr}.memory-options{grid-template-columns:1fr}.memory-options button{width:100%}}
+@media(max-width:480px){.team-panel,.memory-panel,.team-history{padding:13px}.team-agent-grid{grid-template-columns:1fr}.team-actions{align-items:stretch;flex-direction:column}.team-actions button{width:100%}.memory-item-head{align-items:flex-start;flex-direction:column;gap:3px}}
+
+
+/* v1.0 · Encrypted local backup and restore */
+.backup-content{width:min(980px,100%);margin:0 auto;padding:28px 24px 54px;display:grid;gap:18px;align-content:start}
+.backup-card{display:grid;gap:10px}
+.backup-card>label{font-size:12px;color:#cbd5ed;font-weight:700}
+.backup-card>input[type=password],.backup-card>input[type=file]{width:100%;border:1px solid #34415e;border-radius:11px;background:#0c1422;color:var(--text);padding:12px;font:inherit;font-size:13px}
+.backup-card>input:focus{outline:0;border-color:#8a7cff;box-shadow:0 0 0 3px #8a7cff20}
+.backup-note,.backup-warning{font-size:11px;line-height:1.8;color:#c8d4ec;margin:0}
+.backup-warning{padding:11px;border:1px solid #68583a;border-radius:10px;background:#2a2416;color:#f3d9a7}
+.restore-confirm{display:flex;align-items:center;gap:9px;font-size:11px;color:#e6c98e}
+.restore-confirm input{width:17px;height:17px;accent-color:#8b7cff}
+.backup-result{border:1px solid #315b57;background:#102722;color:#c3f3df;border-radius:10px;padding:12px;font-size:12px;line-height:1.7;overflow-wrap:anywhere}
+.backup-result.error{border-color:#75444b;background:#2b171e;color:#ffd0d5}
+.backup-limits h2{margin:0;font-size:16px}
+.backup-limits ul{margin:0;padding-inline-start:22px;color:#c4cee5;font-size:12px;line-height:2}
+@media(max-width:760px){.backup-content{padding:18px 13px 35px}}
+@media(max-width:480px){.backup-card{padding:13px}.backup-card .agent-actions{align-items:stretch;flex-direction:column}.backup-card .agent-actions button{width:100%}}
+
+
+/* v1.1 · optional single-owner local authentication */
+.auth-gate{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 50% 20%,#33305b,#0b1020 65%)}.auth-gate[hidden]{display:none}.auth-card{width:min(430px,100%);padding:30px;border:1px solid #41456d;border-radius:22px;background:linear-gradient(150deg,#1b2340,#101827);box-shadow:0 25px 90px #0009;display:grid;gap:12px}.auth-mark{width:54px;height:54px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(135deg,#8b7cff,#55d4cf);font-size:27px;font-weight:900}.auth-card h1{font-size:25px;margin:0}.auth-card p{font-size:12px;line-height:1.8;color:#b6c2df;margin:0}.auth-card form{display:grid;gap:9px;margin-top:8px}.auth-card label{font-size:12px;color:#d5def3;font-weight:700}.auth-card input{width:100%;padding:13px;border:1px solid #394765;border-radius:11px;background:#0c1422;color:#fff;font:inherit;direction:ltr;text-align:left}.auth-card input:focus{outline:0;border-color:#8b7cff;box-shadow:0 0 0 3px #8b7cff25}.auth-card button{width:100%;margin-top:8px}.auth-card small{font-size:10px;line-height:1.7;color:#95a4c3}.auth-error{padding:9px 11px;border:1px solid #75444b;border-radius:9px;background:#2b171e;color:#ffd0d5!important}.auth-error[hidden]{display:none}
+
+/* v1.2/v1.3 · account isolation and encrypted sync vault */
+.account-modal{position:fixed;inset:0;z-index:1100;display:grid;place-items:center;padding:18px;background:#050812cc;backdrop-filter:blur(8px)}
+.account-modal[hidden]{display:none}
+.account-modal-card{width:min(620px,100%);max-height:min(90vh,820px);overflow:auto;padding:22px;border:1px solid #3a4665;border-radius:20px;background:linear-gradient(150deg,#1a233b,#101827);box-shadow:0 25px 90px #000b;display:grid;gap:16px}
+.account-modal-card .section-heading{gap:12px}.account-modal-card h2{margin:0 0 4px;font-size:19px}.account-modal-card p{margin:0;color:var(--muted);font-size:11px;line-height:1.7}
+.account-create-form{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:14px;border:1px solid #2f3c5a;border-radius:13px;background:#0f1727}
+.account-create-form label{font-size:11px;color:#cbd5ed;font-weight:700;align-self:end}
+.account-create-form input{min-width:0;width:100%;padding:11px;border:1px solid #34415e;border-radius:9px;background:#0a1220;color:var(--text);font:inherit;font-size:12px}
+.account-create-form input:focus{outline:0;border-color:#8b7cff;box-shadow:0 0 0 3px #8b7cff20}
+.account-create-form button,.account-create-form p{grid-column:1/-1}
+.account-list{display:grid;gap:8px}.account-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:11px;border:1px solid #2d3955;border-radius:11px;background:#121d30}
+.account-info{display:grid;gap:4px;flex:1;min-width:130px}.account-info strong{font-size:12px}.account-info small{font-size:10px;color:#93a1c0}
+.account-modal-card>small{font-size:10px;line-height:1.7;color:#96a3be}
+@media(max-width:560px){.account-modal-card{padding:14px}.account-create-form{grid-template-columns:1fr}.account-create-form button,.account-create-form p{grid-column:auto}.account-row{align-items:stretch}.account-row button{flex:1}}
+
+.agent-quality{border:1px solid #496b60;border-radius:10px;padding:10px 12px;margin:10px 0;background:rgba(30,70,57,.22)}
+.agent-quality ul{margin:8px 0;padding-inline-start:22px;display:grid;gap:4px}
+.agent-quality small{display:block;opacity:.78;line-height:1.6}
+
+/* v2.5 · pasted test-output analysis */
+.test-analysis-card{display:grid;gap:10px;margin:14px 0;padding:15px;border:1px solid #34415e;border-radius:14px;background:#111b2b}
+.test-analysis-card .section-heading{margin:0}.test-analysis-card h3{font-size:14px;margin:0 0 4px}.test-analysis-card p{font-size:11px;color:#aebbd8;line-height:1.7;margin:0}
+.test-analysis-card textarea{width:100%;min-height:105px;resize:vertical;border:1px solid #34415e;border-radius:10px;background:#0b1321;color:#e8edff;padding:11px;font:11px/1.7 ui-monospace,monospace;direction:auto}
+.test-analysis-explanation{white-space:pre-wrap!important;color:#e0e8fa!important;line-height:1.9!important}
+@media(max-width:480px){.test-analysis-card{padding:11px}.test-analysis-card .agent-actions{align-items:stretch;flex-direction:column}.test-analysis-card .agent-actions button{width:100%}}
+
+
+/* v2.6 browser speech controls */
+#speakLastReply:not(:disabled) { border-color: rgba(100, 190, 255, .45); }
+#stopSpeaking:not(:disabled) { border-color: rgba(255, 120, 120, .5); color: #ffb8b8; }
+
+.file-toolbar-actions{display:flex;align-items:center;gap:7px}.danger-btn{border-color:#74414d;color:#ffaaaa;background:#38202b}.danger-btn:hover{background:#512936}.editor-actions{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end}
+
+/* v2.9 project folder rows */
+.folder-item{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 3px 5px 7px;border:1px solid #27324b;border-radius:7px;background:#141d2d;color:#aebcdb;font-size:11px;direction:ltr}.folder-item span{overflow-wrap:anywhere}.folder-item .small-btn{padding:5px 7px;font-size:10px;white-space:nowrap}
+
+
+/* v3.0 · safer project editor and inline static diagnostics */
+.editor-status{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border-top:1px solid #26334b;background:#111a2a;color:#94a3c2;font:10px/1.5 ui-monospace,Consolas,monospace;direction:ltr;flex-wrap:wrap}
+.editor-status .dirty{color:#f3c77d}
+.editor-diagnostics{padding:10px 12px;border-top:1px solid #34415e;background:#151e30;color:#cbd8f2;font-size:11px;line-height:1.7;overflow-wrap:anywhere}
+.editor-diagnostics[hidden]{display:none}
+.editor-diagnostics strong{display:block;margin-bottom:5px}
+.editor-diagnostics p{margin:3px 0;direction:auto}
+.editor-diagnostics small{display:block;margin-top:6px;color:#91a0bf}
+.editor-diagnostics.error{border-color:#75444b;background:#2a1820;color:#ffd0d5}
+.editor-diagnostics.warning{border-color:#6a5838;background:#292315;color:#f4dca8}
+.editor-diagnostics.ok{border-color:#315b57;background:#112721;color:#c3f3df}
+@media(max-width:560px){.editor-status{justify-content:flex-start}.file-toolbar{align-items:flex-start;gap:8px;flex-wrap:wrap}.file-toolbar-actions{flex-wrap:wrap}}
+
+/* v3.2 editor find/replace */
+.editor-findbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px;background:#121c2d;border-bottom:1px solid #2b3852;direction:rtl}
+.editor-findbar[hidden]{display:none}
+.editor-findbar input{min-width:110px;flex:1;width:130px;background:#0b1321;color:#e8efff;border:1px solid #354360;border-radius:7px;padding:8px;font:12px system-ui;outline:none}
+.editor-findbar input:focus{border-color:#8b80f5;box-shadow:0 0 0 2px #8b80f522}
+.editor-findbar button{white-space:nowrap}
+.editor-findbar span{font-size:10px;color:#9eabd0;min-width:48px;text-align:center}
+@media(max-width:560px){.editor-findbar input{flex-basis:42%}.editor-findbar button{flex:1}}
+
+/* v3.3 editor history controls */
+#editorUndo:disabled,#editorRedo:disabled{opacity:.42;cursor:not-allowed;filter:saturate(.5)}
+
+</style>
+</head>
+<body>
+  <section class="auth-gate" id="authGate" hidden aria-labelledby="authTitle">
+    <div class="auth-card">
+      <div class="brand-mark auth-mark">S</div>
+      <div class="eyebrow">SALIH AI · ACCOUNT SECURITY</div>
+      <h1 id="authTitle">حساب SALIH AI</h1>
+      <p id="authDescription">أنشئ حساب المدير الأول، ثم أضف حسابات منفصلة للأشخاص الذين تسمح لهم بالدخول.</p>
+      <form id="authForm" autocomplete="on">
+        <label for="authUsername">اسم المستخدم</label>
+        <input id="authUsername" type="text" minlength="3" maxlength="32" required autocomplete="username" placeholder="مثال: salih_01">
+        <div id="authDisplayNameWrap" hidden>
+          <label for="authDisplayName">الاسم الظاهر</label>
+          <input id="authDisplayName" type="text" minlength="2" maxlength="60" autocomplete="name" placeholder="اسمك الذي سيظهر داخل التطبيق">
+        </div>
+        <label for="authPassword">كلمة المرور</label>
+        <input id="authPassword" type="password" minlength="12" maxlength="256" required autocomplete="current-password" placeholder="12 حرفاً على الأقل">
+        <div id="authConfirmWrap" hidden>
+          <label for="authPasswordConfirm">تأكيد كلمة المرور</label>
+          <input id="authPasswordConfirm" type="password" minlength="12" maxlength="256" autocomplete="new-password" placeholder="أعد كتابة كلمة المرور">
+        </div>
+        <button class="primary" id="authSubmit" type="submit">تسجيل الدخول</button>
+      </form>
+      <p class="auth-error" id="authError" role="alert" hidden></p>
+      <small>بيانات كل حساب محفوظة في مساحة منفصلة · الجلسة تنتهي بعد 12 ساعة · إنشاء الحسابات بدعوة من المدير.</small>
+    </div>
+  </section>
+  <div class="app-shell" id="appShell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">S</div><div><strong>SALIH AI</strong><small>ذكاء اصطناعي قابل للتوسعة</small></div></div>
+      <button class="primary new-chat" id="newChat">＋ محادثة جديدة</button>
+      <nav class="nav-tabs" aria-label="الأقسام">
+        <button class="nav-tab active" data-view="chat">◉ المحادثة</button>
+        <button class="nav-tab" data-view="studio">▣ استوديو المشاريع</button>
+        <button class="nav-tab" data-view="agents">✧ فريق الوكلاء</button>
+        <button class="nav-tab" data-view="backup">🛡️ النسخ الاحتياطي</button>
+      </nav>
+      <div class="side-heading">المحادثات السابقة</div>
+      <div class="conversation-list" id="conversationList"><div class="muted empty-side">لا توجد محادثات بعد</div></div>
+      <div class="sidebar-bottom"><span class="status-dot" id="statusDot"></span><span id="statusText">جارٍ فحص الاتصال...</span></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuToggle" aria-label="القائمة">☰</button>
+        <div class="top-title"><strong id="pageTitle">المحادثة</strong><span id="pageSubtitle">اسأل، تعلّم، حلّل، وابنِ أفكارك</span></div>
+        <div class="top-actions"><span class="free-pill">مفتوح المصدر · محلي</span><button class="small-btn" id="manageAccounts" type="button" hidden>إدارة الحسابات</button><button class="small-btn" id="installApp" type="button" hidden>تثبيت التطبيق</button><button class="small-btn" id="ownerLogout" type="button" hidden>تسجيل الخروج</button><button class="small-btn" id="runDiagnostics" type="button">فحص النظام</button><button class="icon-btn" id="refreshStatus" title="تحديث الاتصال">↻</button></div>
+      </header>
+
+      <section class="view active" id="chatView">
+        <div class="chat-layout">
+          <div class="model-row">
+            <label for="modeSelect">الوضع</label>
+            <select id="modeSelect"><option value="general">الذكاء العام</option><option value="coding">البرمجة</option><option value="game">صناعة الألعاب</option></select>
+            <label for="modelSelect">النموذج</label>
+            <select id="modelSelect"><option value="auto">تلقائي</option></select>
+            <button class="small-btn" id="reloadModels">تحديث النماذج</button><button class="small-btn" id="exportConversation" type="button" disabled>⬇ تصدير المحادثة</button><button class="small-btn" id="speakLastReply" type="button" title="قراءة آخر رد بصوت عربي">🔊 قراءة الرد</button><button class="small-btn" id="stopSpeaking" type="button" title="إيقاف القراءة" disabled>■ إيقاف الصوت</button><button class="small-btn search-toggle" id="webSearchToggle" type="button" aria-pressed="false">🌐 بحث الإنترنت: متوقف</button>
+          </div>
+          <div class="messages" id="messages">
+            <div class="welcome" id="welcome">
+              <div class="orb">✦</div>
+              <h1>أهلاً بك في <span>SALIH AI</span></h1>
+              <p>نواة مشروعنا تبدأ من هنا. اختر وضعاً واسأل أي شيء.</p>
+              <div class="suggestions">
+                <button data-prompt="اشرح لي كيف تعمل الشبكات العصبية بطريقة بسيطة">🧠 اشرح الذكاء الاصطناعي</button>
+                <button data-prompt="اكتب لي لعبة متصفح بسيطة واشرح ملفاتها">🎮 ابدأ لعبة صغيرة</button>
+                <button data-prompt="اكتب برنامج Python ينظم ملفاتي مع شرح الكود">💻 ساعدني بالبرمجة</button>
+              </div>
+            </div>
+          </div>
+          <div class="composer-wrap">
+            <div class="composer">
+              <div id="attachmentPreview" class="attachment-preview" hidden aria-live="polite"></div>
+              <textarea id="messageInput" rows="1" maxlength="12000" placeholder="اكتب سؤالك لـ SALIH AI..."></textarea>
+              <div class="composer-actions">
+                <button class="icon-btn" id="voiceInput" title="إملاء صوتي من المتصفح">🎙</button>
+                <span class="composer-hint">Enter للإرسال · Shift+Enter لسطر جديد</span>
+                <button class="send-btn" id="sendButton" aria-label="إرسال">➤</button>
+              </div>
+              <div class="multimodal-actions">
+                <label class="small-btn attach-label" for="attachmentInput">📎 إرفاق صورة أو ملف</label>
+                <input id="attachmentInput" type="file" hidden multiple accept="image/png,image/jpeg,image/webp,.txt,.md,.csv,.json,.py,.js,.html,.css,.xml,.yml,.yaml,.pdf,.docx">
+                <button class="small-btn" id="recordAudio" type="button">● تسجيل صوت</button>
+                <label class="language-label" for="transcriptionLanguage">لغة الصوت</label>
+                <select id="transcriptionLanguage" class="language-select"><option value="">تلقائي</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="en">English</option></select>
+              </div>
+            </div>
+            <div class="disclaimer">افهم الصور والملفات عبر نموذج محلي متوافق. تسجيل الصوت يحتاج إضافة Whisper محلية اختيارية؛ والإملاء الصوتي من المتصفح متاح بزر الميكروفون.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="studioView">
+        <div class="studio-content">
+          <div class="studio-hero"><div><div class="eyebrow">SALIH STUDIO · V1.1</div><h1>مساحة بناء المشاريع</h1><p>أنشئ ألعاب متصفح أو ألعاب Godot 2D و3D، وافحص بنية المشروع ثم صدّره كملف ZIP.</p></div><div class="studio-icon">⌘</div></div>
+          <div class="template-grid">
+            <article class="template-card"><div class="template-icon game">🕹️</div><h3>لعبة متصفح 2D</h3><p>قالب HTML وCSS وJavaScript مع لعبة خفيفة تدعم اللمس ولوحة المفاتيح.</p><button class="primary create-project" data-template="web-game">إنشاء لعبة متصفح</button></article>
+            <article class="template-card"><div class="template-icon game">🎨</div><h3>Godot 2D</h3><p>مشروع Godot 4 ثنائي الأبعاد مع مشهد رئيسي ولاعب وجاذبية وقفز وGDScript.</p><button class="primary create-project" data-template="godot-2d">إنشاء مشروع Godot 2D</button></article>
+            <article class="template-card"><div class="template-icon game">🌐</div><h3>Godot 3D</h3><p>مشروع ثلاثي الأبعاد مع أرضية وإضاءة ولاعب CharacterBody3D وكاميرا متابعة.</p><button class="primary create-project" data-template="godot-3d">إنشاء مشروع Godot 3D</button></article>
+            <article class="template-card"><div class="template-icon py">🐍</div><h3>مشروع Python</h3><p>مشروع Python بسيط ومنظم كنقطة بداية لتطبيقك القادم.</p><button class="secondary create-project" data-template="python">إنشاء مشروع Python</button></article>
+          </div>
+          <section class="agent-panel" aria-labelledby="agentTitle">
+            <div class="section-heading"><div><div class="eyebrow">SALIH CODING AGENT · PHASE 3 + GAME STUDIO</div><h2 id="agentTitle">وكيل البرمجة الذكي</h2><p>اكتب فكرتك؛ سيضع خطة ثم ينشئ ملفات المشروع بعد موافقتك.</p></div><span class="agent-mark">⌘</span></div>
+            <div class="agent-form">
+              <label for="agentProjectSelect">المشروع المستهدف</label>
+              <select id="agentProjectSelect"><option value="">اختر مشروعاً أولاً</option></select>
+              <label for="agentRequest">ماذا تريد أن يبني SALIH AI؟</label>
+              <textarea id="agentRequest" rows="4" maxlength="6000" placeholder="مثال: أنشئ لعبة منصات 2D باللغة العربية، فيها لاعب يقفز ويجمع العملات وثلاث مراحل... "></textarea>
+              <div class="agent-actions"><span class="agent-hint">أولاً سيعرض خطة الملفات ولن يغيّر مشروعك بعد.</span><button class="primary" id="makeAgentPlan">إنشاء الخطة</button></div>
+            </div>
+            <div class="agent-plan" id="agentPlanPanel" hidden>
+              <h3>خطة SALIH AI</h3><p id="agentPlanSummary"></p>
+              <div class="agent-columns"><div><strong>الملفات المقترحة</strong><div id="agentPlanFiles" class="agent-list"></div></div><div><strong>خطوات البناء</strong><div id="agentPlanSteps" class="agent-list"></div></div></div>
+              <label class="overwrite-option"><input type="checkbox" id="overwriteExisting"> أسمح باستبدال الملفات الموجودة التي تتطابق أسماؤها مع الخطة</label>
+              <div class="agent-actions"><span class="agent-hint">لن يتم تشغيل الكود تلقائياً.</span><button class="primary" id="approveAgentBuild">اعتماد وإنشاء الملفات</button></div>
+            </div>
+            <div class="agent-result" id="agentBuildResult" role="status" hidden></div>
+          </section>
+          <div class="project-section"><div class="section-heading"><div><h2>مشاريعي</h2><p>المشاريع المحفوظة على هذا الخادم</p></div><span class="count" id="projectCount">0</span></div><div id="projectList" class="project-list"><div class="empty-card">لم تنشئ مشاريع بعد. ابدأ بقالب لعبة 2D.</div></div></div>
+          <div class="project-editor" id="projectEditor" hidden>
+            <div class="editor-head"><div><h3 id="editorTitle">المشروع</h3><small id="editorMeta"></small></div><div class="editor-actions"><button class="secondary" id="newProjectFile">＋ ملف جديد</button><button class="secondary" id="newProjectFolder">＋ مجلد جديد</button><button class="secondary" id="projectValidateButton">فحص الكود</button><button class="secondary" id="projectTestsButton">إنشاء اختبارات</button><button class="secondary" id="gameCheckButton">فحص اللعبة</button><button class="secondary" id="exportProject">تصدير ZIP</button></div></div>
+            <div class="game-check-result" id="projectValidationResult" hidden aria-live="polite"></div><div class="game-check-result" id="projectTestsResult" hidden aria-live="polite"></div><div class="game-check-result" id="gameCheckResult" hidden aria-live="polite"></div>
+            <section class="test-analysis-card" aria-labelledby="testAnalysisTitle"><div class="section-heading"><div><h3 id="testAnalysisTitle">تحليل نتيجة الاختبارات</h3><p>الصق مخرجات pytest أو unittest ليشرح SALIH AI أسباب الفشل المحتملة.</p></div></div><textarea id="testOutputInput" rows="5" maxlength="12000" placeholder="الصق هنا نتيجة تشغيل الاختبارات…" spellcheck="false"></textarea><div class="agent-actions"><span class="agent-hint">تحليل نصي فقط؛ لن يتم تشغيل أي كود.</span><button class="secondary" id="analyzeTestOutputButton" type="button">تحليل النتيجة</button></div><div class="game-check-result" id="testOutputAnalysisResult" hidden aria-live="polite"></div></section>
+            <div class="editor-grid"><div class="file-list" id="fileList"></div><div class="file-edit"><div class="file-toolbar"><span id="currentFileName">اختر ملفاً</span><span class="editor-language" id="editorLanguage">نص عادي</span><div class="file-toolbar-actions"><button class="small-btn" id="renameFile" disabled>إعادة تسمية</button><button class="small-btn danger-btn" id="deleteFile" disabled>حذف الملف</button><button class="small-btn" id="editorUndo" type="button" disabled title="تراجع Ctrl+Z">↶ تراجع</button><button class="small-btn" id="editorRedo" type="button" disabled title="إعادة Ctrl+Y">↷ إعادة</button><button class="small-btn" id="checkCurrentFile" disabled>فحص الملف</button><button class="small-btn" id="saveFile" disabled>حفظ الملف</button></div></div><div class="editor-findbar" id="editorFindbar" hidden aria-label="البحث والاستبدال">
+                <input id="editorFindInput" type="search" placeholder="ابحث داخل الملف…" aria-label="نص البحث" autocomplete="off">
+                <input id="editorReplaceInput" type="text" placeholder="استبدال بـ…" aria-label="نص الاستبدال" autocomplete="off">
+                <button class="small-btn" id="editorFindPrev" type="button" title="النتيجة السابقة">↑</button>
+                <button class="small-btn" id="editorFindNext" type="button" title="النتيجة التالية">↓</button>
+                <button class="small-btn" id="editorReplaceOne" type="button">استبدال</button>
+                <button class="small-btn" id="editorReplaceAll" type="button">استبدال الكل</button>
+                <span id="editorFindCount" aria-live="polite">0 نتيجة</span>
+                <button class="small-btn" id="editorFindClose" type="button" aria-label="إغلاق البحث">×</button>
+              </div>
+              <div class="editor-stage" id="editorStage"><div class="editor-gutter" id="editorGutter" aria-hidden="true">1</div><pre class="editor-highlight" id="editorHighlight" aria-hidden="true"><code id="highlightedCode"></code></pre><textarea id="fileContent" spellcheck="false" placeholder="محتوى الملف يظهر هنا..." disabled></textarea></div><div class="editor-status" id="editorStatus" aria-live="polite"><span id="editorSaveState">لا يوجد ملف مفتوح</span><span id="editorCursor">السطر 1 · العمود 1</span><span id="editorCounts">0 سطر · 0 حرف</span></div><div class="editor-diagnostics" id="editorDiagnostics" hidden aria-live="polite"></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="agentsView">
+        <div class="agents-content">
+          <div class="agents-hero">
+            <div>
+              <div class="eyebrow">SALIH AI · MULTI-AGENT INTELLIGENCE · V1.1</div>
+              <h1>فريق عقول يعمل معك</h1>
+              <p>اختر خبراءك، أعطهم مهمة واحدة، ودع المنسق يجمع تحليلاتهم في خطة موحدة. يعمل الفريق بالتتابع لتخفيف الضغط على الأجهزة المحلية.</p>
+            </div>
+            <div class="agents-orb">✧</div>
+          </div>
+
+          <section class="team-panel">
+            <div class="section-heading"><div><h2>تشغيل فريق جديد</h2><p>الوكيل لا ينفذ أوامر ولا يغير ملفات المشاريع؛ هذه المرحلة للتخطيط والتحليل والتعاون.</p></div><span class="count">حتى 5 وكلاء</span></div>
+            <label for="teamTask">ما المهمة التي تريد من الفريق إنجازها؟</label>
+            <textarea id="teamTask" rows="5" maxlength="6000" placeholder="مثال: خطط لبناء لعبة مغامرات 2D على Godot، وحدد الأنظمة المطلوبة ومراحل التطوير ومخاطر الأداء على الأجهزة اللوحية..."></textarea>
+            <div class="team-options">
+              <div><label for="teamProjectSelect">المشروع المرتبط (اختياري)</label><select id="teamProjectSelect"><option value="">لا يوجد مشروع محدد</option></select></div>
+              <div><label for="teamModeSelect">نوع المهمة</label><select id="teamModeSelect"><option value="general">مهمة عامة</option><option value="coding">برمجة</option><option value="game">صناعة ألعاب</option></select></div>
+              <div><label for="teamModelSelect">النموذج</label><select id="teamModelSelect"><option value="auto">تلقائي</option></select></div>
+            </div>
+            <div class="team-agent-picker">
+              <strong>اختر أعضاء الفريق</strong>
+              <div class="team-agent-grid">
+                <label><input type="checkbox" name="teamAgent" value="planner" checked><span><b>🧭 المخطط</b><small>يقسم المهمة إلى مراحل</small></span></label>
+                <label><input type="checkbox" name="teamAgent" value="researcher"><span><b>🔎 الباحث</b><small>يكشف المعلومات الناقصة</small></span></label>
+                <label><input type="checkbox" name="teamAgent" value="architect" checked><span><b>🏗️ المهندس المعماري</b><small>يصمم بنية النظام</small></span></label>
+                <label><input type="checkbox" name="teamAgent" value="coder" checked><span><b>💻 المبرمج</b><small>يخطط التنفيذ والكود</small></span></label>
+                <label><input type="checkbox" name="teamAgent" value="game_designer"><span><b>🎮 مصمم الألعاب</b><small>يصمم تجربة اللعب</small></span></label>
+                <label><input type="checkbox" name="teamAgent" value="reviewer" checked><span><b>🧪 المراجع</b><small>يفحص التناقضات والنواقص</small></span></label>
+                <label><input type="checkbox" name="teamAgent" value="security"><span><b>🛡️ مدقق الأمان</b><small>يراجع الخصوصية والمخاطر</small></span></label>
+              </div>
+            </div>
+            <div class="team-actions"><span class="agent-hint">قد ينفذ SALIH AI عدة طلبات للنموذج المحلي لكل مهمة.</span><button class="primary" id="runAgentTeam">تشغيل فريق الوكلاء ✧</button></div>
+            <div class="team-result" id="teamResult" hidden aria-live="polite"></div>
+          </section>
+
+          <section class="memory-panel">
+            <div class="section-heading"><div><h2>الذاكرة القابلة للإدارة</h2><p>احفظ قرارات ومعلومات مشاريع تختارها بنفسك. لا يتم حفظ ذكريات تلقائياً.</p></div><span class="memory-mark">⌁</span></div>
+            <div class="memory-form">
+              <label for="memoryTitle">عنوان المعلومة</label>
+              <input id="memoryTitle" maxlength="80" placeholder="مثال: أسلوب مشروع اللعبة" />
+              <label for="memoryContent">المعلومة التي تريد حفظها</label>
+              <textarea id="memoryContent" rows="3" maxlength="2000" placeholder="مثال: أريد أن تكون اللعبة 2D وتدعم العربية والتركية والإنجليزية..."></textarea>
+              <div class="memory-options"><div><label for="memoryScope">مكان الحفظ</label><select id="memoryScope"><option value="global">ذاكرة عامة</option><option value="project">ذاكرة مشروع محدد</option></select></div><div id="memoryProjectWrap" hidden><label for="memoryProjectSelect">المشروع</label><select id="memoryProjectSelect"><option value="">اختر مشروعاً</option></select></div><button class="primary" id="saveMemory">حفظ في الذاكرة</button></div>
+            </div>
+            <div class="memory-list-wrap"><div class="section-heading"><div><h3>الذكريات المحفوظة</h3></div><button class="small-btn" id="refreshMemories">تحديث</button></div><div id="memoryList" class="memory-list"><div class="empty-card">لا توجد ذكريات محفوظة بعد.</div></div></div>
+          </section>
+
+          <section class="team-history">
+            <div class="section-heading"><div><h2>سجل عمل الفريق</h2><p>النتائج السابقة محفوظة محلياً ويمكن فتحها لاحقاً.</p></div><button class="small-btn" id="refreshAgentRuns">تحديث السجل</button></div>
+            <div id="agentRunList" class="agent-run-list"><div class="empty-card">لا توجد مهام سابقة.</div></div>
+            <div id="agentRunDetail" class="team-result" hidden></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="view" id="backupView">
+        <div class="backup-content">
+          <div class="agents-hero">
+            <div>
+              <div class="eyebrow">SALIH AI · PRIVATE DATA · V1.3</div>
+              <h1>بياناتك تحت سيطرتك</h1>
+              <p>أنشئ نسخة احتياطية مشفّرة تشمل المحادثات والمشاريع والذاكرة وسجل الوكلاء وملفات مساحة العمل، ثم استعدها عند الحاجة.</p>
+            </div>
+            <div class="agents-orb">🛡️</div>
+          </div>
+
+          <section class="team-panel backup-card">
+            <div class="section-heading"><div><h2>إنشاء نسخة احتياطية مشفّرة</h2><p>تشفير AES-256-GCM مع اشتقاق مفتاح من كلمة المرور باستخدام PBKDF2-HMAC-SHA256.</p></div><span class="memory-mark">🔒</span></div>
+            <label for="backupPassphrase">كلمة مرور النسخة الاحتياطية</label>
+            <input id="backupPassphrase" type="password" minlength="10" maxlength="256" autocomplete="new-password" placeholder="10 أحرف على الأقل" />
+            <p class="backup-note">استخدم كلمة مرور قوية واحفظها بمكان آمن. لا يمكن استعادة النسخة بدونها، ولا تُرسل كلمة المرور إلى خدمات خارجية.</p>
+            <div class="agent-actions"><span class="agent-hint">يتم تضمين قاعدة البيانات ومجلد المشاريع فقط؛ لا يتم تضمين نماذج Ollama.</span><button class="primary" id="exportBackup">إنشاء وتنزيل النسخة</button></div>
+            <div class="backup-result" id="backupExportResult" role="status" hidden></div>
+          </section>
+
+          <section class="team-panel backup-card">
+            <div class="section-heading"><div><h2>استعادة نسخة سابقة</h2><p>الاستعادة تستبدل قاعدة البيانات ومجلد المشاريع الحاليين بمحتويات النسخة المختارة.</p></div><span class="memory-mark">↩</span></div>
+            <label for="restoreFile">ملف النسخة (.sai)</label>
+            <input id="restoreFile" type="file" accept=".sai,application/octet-stream" />
+            <label for="restorePassphrase">كلمة مرور النسخة</label>
+            <input id="restorePassphrase" type="password" minlength="10" maxlength="256" autocomplete="current-password" placeholder="أدخل كلمة المرور المستخدمة عند إنشاء النسخة" />
+            <label class="restore-confirm"><input type="checkbox" id="restoreConfirm" /> أفهم أن الاستعادة ستحل محل البيانات والمشاريع الموجودة حالياً</label>
+            <div class="backup-warning"><strong>تنبيه:</strong> أنشئ نسخة من بياناتك الحالية قبل الاستعادة؛ الاستعادة لا تدمج النسختين.</div>
+            <div class="agent-actions"><span class="agent-hint">يتم التحقق من كلمة المرور وسلامة الملفات قبل استبدال أي بيانات.</span><button class="secondary" id="restoreBackup">التحقق ثم الاستعادة</button></div>
+            <div class="backup-result" id="backupRestoreResult" role="status" hidden></div>
+          </section>
+          <section class="team-panel backup-card">
+            <div class="section-heading"><div><h2>مزامنة مشفّرة بين أجهزتك</h2><p>ارفع لقطة احتياطية مشفّرة إلى خزنتك الخاصة على خادم SALIH AI، ثم نزّلها من جهاز آخر.</p></div><span class="memory-mark">⇄</span></div>
+            <div class="backup-warning"><strong>مهم:</strong> هذه مزامنة يدوية لنسخة كاملة وليست دمجاً فورياً. الخزنة لا تفك تشفير الملف عند التخزين أو التنزيل ولا تحفظ كلمة المرور. لكن إنشاء النسخة يتم على خادم SALIH AI، لذلك تمر كلمة المرور عبر الخادم؛ هذه ليست حماية طرف-إلى-طرف ضد مشغّل الخادم. استخدم HTTPS دائماً عند الاتصال عبر شبكة غير موثوقة، واحفظ كلمة المرور بأمان.</div>
+            <div class="agent-actions"><span class="agent-hint" id="syncVaultStatus">جارٍ تحميل حالة الخزنة…</span><button class="secondary" id="refreshSyncVault" type="button">تحديث الحالة</button></div>
+            <div class="agent-actions"><span class="agent-hint">استخدم كلمة المرور في الحقل أعلاه لإنشاء نسخة جديدة ورفعها.</span><button class="primary" id="pushSyncVault" type="button">إنشاء نسخة ورفعها</button></div>
+            <div class="agent-actions"><span class="agent-hint">التنزيل لا يستبدل بياناتك حتى تؤكد الاستعادة وتدخل كلمة المرور.</span><button class="secondary" id="pullSyncVault" type="button">تنزيل نسخة الخزنة</button></div>
+            <div class="backup-result" id="syncVaultResult" role="status" hidden></div>
+          </section>
+          <section class="team-panel backup-card backup-limits">
+            <h2>ملاحظات مهمة</h2>
+            <ul>
+              <li>النسخة مشفّرة، لكن فقدان كلمة المرور يعني عدم إمكانية استعادتها.</li>
+              <li>النماذج المحلية التي تم تنزيلها في Ollama لا تدخل ضمن النسخة لأنها قد تكون ضخمة جداً؛ أعد تنزيلها بشكل منفصل.</li>
+              <li>احتفظ بالنسخة في مكان خاص ولا ترفعها إلى مستودع عام.</li>
+              <li>خزنة المزامنة منفصلة لكل حساب، وتحفظ نسخة مشفّرة فقط. لا يوجد دمج تلقائي أو مزامنة لحظية بين الأجهزة.</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <section class="account-modal" id="accountModal" hidden aria-labelledby="accountModalTitle">
+    <div class="account-modal-card">
+      <div class="section-heading"><div><h2 id="accountModalTitle">إدارة الحسابات</h2><p>أنشئ حساباً منفصلاً أو أوقف حساباً موجوداً.</p></div><button class="icon-btn" id="closeAccountModal" type="button" aria-label="إغلاق">×</button></div>
+      <form id="newAccountForm" class="account-create-form">
+        <label for="newAccountName">الاسم الظاهر</label><input id="newAccountName" required minlength="2" maxlength="60" placeholder="اسم الشخص">
+        <label for="newAccountUsername">اسم المستخدم</label><input id="newAccountUsername" required minlength="3" maxlength="32" placeholder="username" autocomplete="off">
+        <label for="newAccountPassword">كلمة المرور المؤقتة</label><input id="newAccountPassword" required type="password" minlength="12" maxlength="256" placeholder="12 حرفاً على الأقل" autocomplete="new-password">
+        <button class="primary" id="createAccountButton" type="submit">إنشاء الحساب</button>
+        <p class="auth-error" id="accountFormError" hidden role="alert"></p>
+      </form>
+      <div class="account-list" id="accountList"><div class="empty-card">جارٍ تحميل الحسابات…</div></div>
+      <small>المدير يستطيع تعطيل حساب أو إعادة تعيين كلمة مروره. لا يستطيع المستخدم العادي مشاهدة هذه الصفحة.</small>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+  <script defer>
+const $ = (id) => document.getElementById(id);
+let currentConversation = null;
+let currentProject = null;
+let currentFile = null;
+let fileDirty = false;
+let savedFileContent = '';
+let editorHistory = [];
+let editorHistoryIndex = -1;
+let editorHistoryLastInputType = '';
+let editorHistoryLastInputAt = 0;
+const EDITOR_HISTORY_LIMIT = 150;
+let busy = false;
+let webSearchEnabled = false;
+let approvedAgentPlan = null;
+let toastTimer = null;
+let pendingAttachments = [];
+let mediaRecorder = null;
+let mediaStream = null;
+let audioChunks = [];
+let currentAccount = null;
+
+function toast(message) {
+  const el = $('toast'); el.textContent = message; el.classList.add('show');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 3300);
+}
+async function api(url, options = {}) {
+  const response = await fetch(url, {headers: {'Content-Type': 'application/json', ...(options.headers || {})}, ...options});
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.detail || `HTTP ${response.status}`);
+  return data;
+}
+
+async function apiMultipart(url, formData) {
+  const response = await fetch(url, {method: 'POST', body: formData});
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.detail || `HTTP ${response.status}`);
+  return data;
+}
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function setBusy(value) { busy = value; $('sendButton').disabled = value; $('sendButton').textContent = value ? '…' : '➤'; }
+
+async function refreshHealth() {
+  try {
+    const data = await api('/api/health');
+    const connected = data.ollama === 'connected' && data.model_count > 0;
+    $('statusDot').className = `status-dot ${connected ? 'online' : 'offline'}`;
+    $('statusText').textContent = connected ? `متصل · ${data.model_count} نموذج` : 'النموذج غير متصل';
+    if (!connected) $('statusText').title = data.message || 'حمّل نموذجاً في Ollama';
+  } catch (error) {
+    $('statusDot').className = 'status-dot offline'; $('statusText').textContent = 'الخادم غير متاح';
+  }
+}
+async function loadModels() {
+  const selects = [$('modelSelect'), $('teamModelSelect')].filter(Boolean);
+  try {
+    const data = await api('/api/models');
+    const options = '<option value="auto">تلقائي</option>' + data.models.map(m => `<option value="${escapeHtml(m.name)}">${escapeHtml(m.name)}</option>`).join('');
+    selects.forEach(select => { const previous = select.value; select.innerHTML = options; if ([...select.options].some(o => o.value === previous)) select.value = previous; });
+    toast(`تم العثور على ${data.models.length} نموذج`);
+  } catch (error) {
+    selects.forEach(select => { select.innerHTML = '<option value="auto">تلقائي</option>'; });
+    toast('لم أجد نماذج محلية. شغّل Ollama وحمّل نموذجاً.');
+  }
+  refreshHealth();
+}
+async function loadConversations() {
+  const data = await api('/api/conversations');
+  $('conversationList').innerHTML = data.conversations.length ? data.conversations.map(c =>
+    `<button class="conversation-item ${c.id === currentConversation ? 'active' : ''}" data-id="${c.id}" title="${escapeHtml(c.title)}">${escapeHtml(c.title)}</button>`
+  ).join('') : '<div class="muted empty-side">لا توجد محادثات بعد</div>';
+  $('conversationList').querySelectorAll('[data-id]').forEach(button => button.addEventListener('click', () => openConversation(button.dataset.id)));
+}
+function addMessage(role, content, model = null, sources = [], attachments = []) {
+  $('welcome')?.remove();
+  const wrap = document.createElement('article'); wrap.className = `message ${role}`;
+  const label = role === 'user' ? 'أنت' : `SALIH AI${model ? ' · ' + model : ''}`;
+  const head = document.createElement('div'); head.className = 'message-head'; head.textContent = label;
+  const bubble = document.createElement('div'); bubble.className = 'bubble'; bubble.textContent = content;
+  wrap.append(head, bubble);
+  if (Array.isArray(attachments) && attachments.length) {
+    const attachmentBox = document.createElement('div'); attachmentBox.className = 'message-attachments';
+    attachments.forEach(file => { const chip = document.createElement('span'); chip.className = 'attachment-chip'; chip.textContent = `${file.kind === 'image' ? '🖼' : '📄'} ${file.name || 'مرفق'}`; attachmentBox.append(chip); });
+    wrap.append(attachmentBox);
+  }
+  if (role === 'assistant') {
+    const tools = document.createElement('div'); tools.className = 'message-tools';
+    const copy = document.createElement('button'); copy.textContent = 'نسخ الإجابة'; copy.onclick = async () => { await navigator.clipboard?.writeText(content); toast('تم نسخ الإجابة'); };
+    const speak = document.createElement('button'); speak.textContent = '🔊 استمع'; speak.onclick = () => speakText(content);
+    tools.append(copy, speak); wrap.append(tools);
+    if (Array.isArray(sources) && sources.length) addSourceList(wrap, sources);
+  }
+  $('messages').append(wrap); $('messages').scrollTop = $('messages').scrollHeight;
+}
+
+function addSourceList(parent, sources) {
+  const section = document.createElement('details'); section.className = 'source-list';
+  const summary = document.createElement('summary'); summary.textContent = `المصادر (${sources.length})`; section.append(summary);
+  const list = document.createElement('div'); list.className = 'source-items';
+  sources.forEach((source, index) => {
+    try {
+      const parsed = new URL(source.url);
+      if (!['http:', 'https:'].includes(parsed.protocol)) return;
+      const item = document.createElement('article'); item.className = 'source-item';
+      const link = document.createElement('a'); link.href = parsed.href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      link.textContent = `[${index + 1}] ${source.title || source.domain || parsed.hostname}`;
+      const meta = document.createElement('small'); meta.textContent = `${source.domain || parsed.hostname}${source.date ? ' · ' + source.date : ''}`;
+      const snippet = document.createElement('p'); snippet.textContent = source.snippet || '';
+      item.append(link, meta, snippet); list.append(item);
+    } catch (_) { /* ignore malformed result URLs */ }
+  });
+  if (list.childElementCount) { section.append(list); parent.append(section); }
+}
+
+function updateWebSearchToggle() {
+  const button = $('webSearchToggle');
+  button.textContent = webSearchEnabled ? '🌐 بحث الإنترنت: مفعّل' : '🌐 بحث الإنترنت: متوقف';
+  button.classList.toggle('active', webSearchEnabled);
+  button.setAttribute('aria-pressed', String(webSearchEnabled));
+}
+
+function speakText(text) {
+  if (!('speechSynthesis' in window)) return toast('ميزة القراءة الصوتية غير مدعومة في هذا المتصفح');
+  window.speechSynthesis.cancel(); const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = /[\u0600-\u06FF]/.test(text) ? 'ar' : 'en'; window.speechSynthesis.speak(utterance);
+}
+async function openConversation(id) {
+  currentConversation = id;
+  $('exportConversation').disabled = false;
+  try {
+    const data = await api(`/api/conversations/${id}/messages`); currentConversation = id;
+    $('messages').innerHTML = '';
+    if (!data.messages.length) showWelcome();
+    data.messages.forEach(m => addMessage(m.role, m.content, m.model, m.sources || [], m.attachments || []));
+    await loadConversations(); showView('chat');
+  } catch (error) { toast(error.message); }
+}
+function showWelcome() {
+  $('messages').innerHTML = `<div class="welcome" id="welcome"><div class="orb">✦</div><h1>أهلاً بك في <span>SALIH AI</span></h1><p>نواة مشروعنا تبدأ من هنا. اختر وضعاً واسأل أي شيء.</p><div class="suggestions"><button data-prompt="اشرح لي كيف تعمل الشبكات العصبية بطريقة بسيطة">🧠 اشرح الذكاء الاصطناعي</button><button data-prompt="اكتب لي لعبة متصفح بسيطة واشرح ملفاتها">🎮 ابدأ لعبة صغيرة</button><button data-prompt="اكتب برنامج Python ينظم ملفاتي مع شرح الكود">💻 ساعدني بالبرمجة</button></div></div>`;
+  bindSuggestions();
+}
+async function sendMessage() {
+  const input = $('messageInput'); const message = input.value.trim();
+  if ((!message && !pendingAttachments.length) || busy) return;
+  const outgoingFiles = [...pendingAttachments];
+  const attachmentMeta = outgoingFiles.map(file => ({name: file.name, kind: file.type.startsWith('image/') ? 'image' : (file.name.toLowerCase().endsWith('.pdf') ? 'pdf' : (file.name.toLowerCase().endsWith('.docx') ? 'docx' : 'text'))}));
+  addMessage('user', message || 'حلّل المرفقات المرفقة.', null, [], attachmentMeta);
+  input.value = ''; input.style.height = 'auto'; setBusy(true);
+  const pending = document.createElement('article'); pending.className = 'message assistant'; pending.innerHTML = '<div class="message-head">SALIH AI</div><div class="bubble">يفكر الآن…</div>'; $('messages').append(pending); $('messages').scrollTop = $('messages').scrollHeight;
+  try {
+    let data;
+    if (outgoingFiles.length) {
+      const form = new FormData();
+      form.append('message', message); if (currentConversation) form.append('conversation_id', currentConversation);
+      form.append('mode', $('modeSelect').value); form.append('model', $('modelSelect').value); form.append('web_search', String(webSearchEnabled));
+      outgoingFiles.forEach(file => form.append('files', file, file.name));
+      data = await apiMultipart('/api/chat/multimodal', form);
+    } else {
+      data = await api('/api/chat', {method: 'POST', body: JSON.stringify({conversation_id: currentConversation, message, mode: $('modeSelect').value, model: $('modelSelect').value, web_search: webSearchEnabled})});
+    }
+    currentConversation = data.conversation_id; $('exportConversation').disabled = false; pending.remove(); addMessage('assistant', data.message.content, data.model, data.sources || []); await loadConversations();
+    if (data.research?.notice) toast(data.research.notice);
+    if (data.notice) toast(data.notice);
+    clearPendingAttachments();
+  } catch (error) {
+    pending.remove(); addMessage('assistant', `لم أستطع إكمال الطلب: ${error.message}\n\nتأكد من اتصال Ollama، ومن تثبيت نموذج متوافق مع الصور عند إرفاق صورة.`, null); toast(error.message);
+  } finally { clearPendingAttachments(); setBusy(false); }
+}
+
+function bindSuggestions() { document.querySelectorAll('[data-prompt]').forEach(b => b.onclick = () => { $('messageInput').value = b.dataset.prompt; sendMessage(); }); }
+function showView(name) {
+  const views = {chat: 'chatView', studio: 'studioView', agents: 'agentsView', backup: 'backupView'};
+  if (!views[name]) name = 'chat';
+  Object.entries(views).forEach(([key, id]) => $(id).classList.toggle('active', key === name));
+  document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+  const labels = {
+    chat: ['المحادثة', 'اسأل، تعلّم، حلّل، وابنِ أفكارك'],
+    studio: ['استوديو المشاريع', 'أنشئ المشاريع وحرّر ملفاتها وصدّرها'],
+    agents: ['فريق الوكلاء', 'عدة عقول متخصصة تتعاون على مهامك'],
+    backup: ['النسخ الاحتياطي', 'احمِ بياناتك واستعدها بتشفير محلي']
+  };
+  $('pageTitle').textContent = labels[name][0];
+  $('pageSubtitle').textContent = labels[name][1];
+  $('sidebar').classList.remove('open');
+  if (name !== 'chat') loadProjects();
+  if (name === 'agents') { loadMemories(); loadAgentRuns(); }
+}
+async function createNewChat() {
+  $('exportConversation').disabled = true;
+  currentConversation = null; $('messages').innerHTML = ''; showWelcome(); await loadConversations(); showView('chat'); $('messageInput').focus();
+}
+
+function templateLabel(template) {
+  return ({'python':'Python','web-game':'لعبة متصفح 2D','godot-2d':'Godot 2D','godot-3d':'Godot 3D'})[template] || 'مشروع';
+}
+async function loadProjects() {
+  try {
+    const data = await api('/api/projects'); $('projectCount').textContent = data.projects.length;
+    $('projectList').innerHTML = data.projects.length ? data.projects.map(p => `<div class="project-row"><div class="template-icon ${p.template === 'python' ? 'py' : 'game'}">${p.template === 'python' ? '🐍' : (p.template === 'godot-3d' ? '🌐' : '🎮')}</div><div><div class="project-name">${escapeHtml(p.name)}</div><small>${templateLabel(p.template)} · ${new Date(p.created_at).toLocaleDateString()}</small></div><button class="secondary open-project" data-project="${p.id}">فتح المشروع</button></div>`).join('') : '<div class="empty-card">لم تنشئ مشاريع بعد. اختر قالباً لبدء أول لعبة.</div>';
+    $('projectList').querySelectorAll('[data-project]').forEach(b => b.onclick = () => openProject(b.dataset.project));
+    const fillProjectSelect = (select, emptyLabel) => {
+      if (!select) return;
+      const previous = select.value;
+      select.innerHTML = `<option value="">${emptyLabel}</option>` + data.projects.map(p => `<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)}</option>`).join('');
+      if (data.projects.some(p => p.id === previous)) select.value = previous;
+    };
+    fillProjectSelect($('agentProjectSelect'), 'اختر مشروعاً أولاً');
+    fillProjectSelect($('teamProjectSelect'), 'لا يوجد مشروع محدد');
+    fillProjectSelect($('memoryProjectSelect'), 'اختر مشروعاً');
+  } catch (error) { toast(error.message); }
+}
+async function createProject(template) {
+  const defaultName = ({'python':'مشروع Python','godot-2d':'لعبتي Godot 2D','godot-3d':'لعبتي Godot 3D','web-game':'لعبتي الأولى'})[template] || 'مشروعي';
+  const name = prompt('اسم المشروع:', defaultName); if (!name || !name.trim()) return;
+  try { const project = await api('/api/projects', {method: 'POST', body: JSON.stringify({name: name.trim(), template})}); toast('تم إنشاء المشروع'); await loadProjects(); await openProject(project.id); }
+  catch (error) { toast(error.message); }
+}
+async function openProject(id) {
+  if (fileDirty && !confirm('لديك تغييرات غير محفوظة. هل تريد تجاهلها والانتقال إلى مشروع آخر؟')) return;
+  fileDirty = false;
+  try {
+    currentProject = id;
+    ['agentProjectSelect', 'teamProjectSelect', 'memoryProjectSelect'].forEach(idName => { if ($(idName)) $(idName).value = id; });
+    $('projectEditor').hidden = false; $('editorTitle').textContent = 'ملفات المشروع'; $('gameCheckResult').hidden = true; $('projectValidationResult').hidden = true; $('gameCheckButton').onclick = () => runGameCheck(id); $('projectValidateButton').onclick = () => runProjectValidation(id); $('projectTestsButton').onclick = () => generateProjectTests(id); $('analyzeTestOutputButton').onclick = () => analyzeTestOutput(id);
+    $('newProjectFile').onclick = () => createProjectFile(id);
+    $('newProjectFolder').onclick = () => createProjectFolder(id);
+    $('deleteFile').onclick = () => deleteCurrentProjectFile(id);
+    $('renameFile').onclick = () => renameCurrentProjectFile(id);
+    await refreshProjectFiles(id);
+    $('exportProject').onclick = async () => { if (fileDirty && !confirm('يوجد ملف بتغييرات غير محفوظة. هل تريد تجاهلها وتصدير آخر نسخة محفوظة؟')) return; window.location.href = `/api/projects/${id}/export`; };
+    $('projectEditor').scrollIntoView({behavior: 'smooth', block: 'start'});
+  } catch (error) { toast(error.message); }
+}
+async function runProjectValidation(projectId) {
+  const button = $('projectValidateButton');
+  const panel = $('projectValidationResult');
+  button.disabled = true; button.textContent = 'يفحص الكود…';
+  panel.hidden = false; panel.classList.remove('failed');
+  panel.textContent = 'يفحص صياغة الملفات والمراجع المحلية دون تشغيلها…';
+  try {
+    const data = await api(`/api/projects/${projectId}/validate`);
+    panel.replaceChildren();
+    panel.classList.toggle('failed', !data.ok);
+    const title = document.createElement('strong');
+    title.textContent = data.ok ? (data.warnings.length ? 'اجتاز الفحص مع ملاحظات' : 'اجتاز المشروع الفحص') : 'وجدنا أخطاء تحتاج إصلاحاً';
+    panel.append(title);
+    const meta = document.createElement('p');
+    meta.className = 'game-check-warning';
+    meta.textContent = `تم فحص ${data.checked_count} من ${data.file_count} ملفاً.`;
+    panel.append(meta);
+    const rows = [...(data.errors || []).map(item => ({...item, status: 'error'})), ...(data.warnings || []).map(item => ({...item, status: 'warning'}))];
+    (data.checks || []).forEach(item => rows.push(item));
+    const list = document.createElement('div'); list.className = 'game-check-list';
+    rows.forEach(item => {
+      const row = document.createElement('div');
+      const failed = item.status === 'error';
+      row.className = `game-check-row ${failed ? 'fail' : 'pass'}`;
+      const mark = document.createElement('b'); mark.textContent = failed ? '×' : (item.status === 'warning' ? '!' : '✓');
+      const copy = document.createElement('span'); copy.textContent = `${item.path}: ${item.detail}`;
+      row.append(mark, copy); list.append(row);
+    });
+    panel.append(list);
+    const note = document.createElement('p'); note.className = 'game-check-warning'; note.textContent = data.notice; panel.append(note);
+    if (data.truncated) { const partial = document.createElement('p'); partial.className = 'game-check-warning'; partial.textContent = 'الفحص جزئي بسبب حدود الحجم أو عدد الملفات.'; panel.append(partial); }
+    if (!data.ok && !data.truncated && (data.errors || []).length) {
+      const repairButton = document.createElement('button');
+      repairButton.type = 'button'; repairButton.className = 'primary';
+      repairButton.textContent = 'اقتراح إصلاح بالذكاء الاصطناعي';
+      repairButton.addEventListener('click', () => requestAgentRepair(projectId, panel, repairButton));
+      panel.append(repairButton);
+    }
+    toast(data.ok ? 'اكتمل فحص المشروع' : 'الفحص كشف أخطاء');
+  } catch (error) { panel.classList.add('failed'); panel.textContent = `تعذّر فحص المشروع: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'فحص الكود'; }
+}
+
+async function requestAgentRepair(projectId, panel, triggerButton) {
+  triggerButton.disabled = true; triggerButton.textContent = 'يحلّل الأخطاء ويقترح إصلاحاً…';
+  try {
+    const proposal = await api(`/api/projects/${projectId}/agent/repair/preview`, {
+      method: 'POST', body: JSON.stringify({project_id: projectId, model: $('modelSelect').value})
+    });
+    const section = document.createElement('section'); section.className = 'team-output';
+    const heading = document.createElement('strong'); heading.textContent = proposal.can_apply ? 'اقتراح الإصلاح جاهز للمراجعة' : 'تم إنشاء اقتراح، لكنه يحتاج مراجعة إضافية';
+    section.append(heading);
+    const summary = document.createElement('p');
+    const security = proposal.security_review || {};
+    summary.textContent = `الملفات المقترحة: ${(proposal.files || []).length} — مؤشرات حرجة: ${security.critical_count || 0} — تحذيرات: ${security.warning_count || 0}. ${proposal.notice || ''}`;
+    section.append(summary);
+    (proposal.changes || []).forEach(change => {
+      const details = document.createElement('details');
+      const title = document.createElement('summary'); title.textContent = `${change.path} (+${change.added_lines}/-${change.removed_lines})`;
+      const diff = document.createElement('pre'); diff.textContent = change.diff_preview || 'لا توجد فروقات نصية.';
+      details.append(title, diff); section.append(details);
+    });
+    const after = proposal.validation_after || {};
+    const resultLine = document.createElement('p');
+    resultLine.textContent = `نتيجة الفحص بعد الإصلاح: ${after.ok ? 'ناجح' : 'ما زالت هناك أخطاء'} — أخطاء متبقية: ${(after.errors || []).length}`;
+    section.append(resultLine);
+    if (proposal.can_apply) {
+      const approve = document.createElement('button'); approve.type = 'button'; approve.className = 'primary';
+      approve.textContent = 'اعتماد الإصلاح وحفظ الملفات';
+      approve.addEventListener('click', async () => {
+        if (!confirm('سيتم استبدال الملفات المعروضة فقط بعد التحقق من أنها لم تتغير منذ المعاينة. هل توافق؟')) return;
+        approve.disabled = true; approve.textContent = 'يطبّق الإصلاح…';
+        try {
+          const applied = await api(`/api/projects/${projectId}/agent/repair/apply`, {
+            method: 'POST', body: JSON.stringify({files: proposal.files, expected_hashes: proposal.expected_hashes})
+          });
+          const done = document.createElement('p'); done.textContent = `تم تطبيق الإصلاح على ${applied.files.length} ملف. لم يتم تشغيل الكود. رقم عملية التراجع: ${applied.transaction_id}`;
+          section.append(done); approve.remove();
+          toast('تم تطبيق الإصلاح بعد موافقتك');
+          await loadProjects(); await openProject(projectId); await runProjectValidation(projectId);
+        } catch (error) { approve.disabled = false; approve.textContent = 'اعتماد الإصلاح وحفظ الملفات'; toast(error.message); }
+      });
+      section.append(approve);
+    } else {
+      const warning = document.createElement('p'); warning.className = 'game-check-warning';
+      warning.textContent = 'لم يتم حفظ أي شيء. عدّل الاقتراح أو أصلح الأخطاء المتبقية ثم أعد الفحص.';
+      section.append(warning);
+    }
+    panel.append(section);
+    toast('جهز SALIH AI معاينة الإصلاح دون تغيير الملفات');
+  } catch (error) { toast(error.message); }
+  finally { triggerButton.disabled = false; triggerButton.textContent = 'اقتراح إصلاح بالذكاء الاصطناعي'; }
+}
+
+async function generateProjectTests(projectId) {
+  const button = $('projectTestsButton');
+  const panel = $('projectTestsResult');
+  button.disabled = true; button.textContent = 'يكتب الاختبارات…';
+  panel.hidden = false; panel.replaceChildren(); panel.textContent = 'يحلل ملفات Python ويقترح اختبارات دون تشغيلها…';
+  try {
+    const proposal = await api(`/api/projects/${projectId}/agent/tests/preview`, {
+      method: 'POST', body: JSON.stringify({model: $('modelSelect').value})
+    });
+    panel.replaceChildren();
+    const heading = document.createElement('strong'); heading.textContent = 'معاينة ملفات الاختبار'; panel.append(heading);
+    const note = document.createElement('p'); note.textContent = `${proposal.files.length} ملف اختبار مقترح. ${proposal.notice || ''}`; panel.append(note);
+    (proposal.changes || []).forEach(change => {
+      const details = document.createElement('details'); const title = document.createElement('summary');
+      title.textContent = `${change.path} (+${change.added_lines}/-${change.removed_lines})`;
+      const diff = document.createElement('pre'); diff.textContent = change.diff_preview || 'ملف جديد';
+      details.append(title, diff); panel.append(details);
+    });
+    const validation = proposal.validation || {};
+    const status = document.createElement('p'); status.textContent = `الفحص الساكن: ${validation.ok ? 'ناجح' : 'يحتاج مراجعة'} — الأخطاء: ${(validation.errors || []).length}`; panel.append(status);
+    if (proposal.can_apply) {
+      const approve = document.createElement('button'); approve.type = 'button'; approve.className = 'primary'; approve.textContent = 'اعتماد وحفظ ملفات الاختبار';
+      approve.addEventListener('click', async () => {
+        if (!confirm('سيتم إضافة ملفات الاختبار الجديدة فقط. لن يتم تشغيلها. هل توافق؟')) return;
+        approve.disabled = true; approve.textContent = 'يحفظ الاختبارات…';
+        try {
+          const saved = await api(`/api/projects/${projectId}/agent/tests/apply`, {method:'POST', body:JSON.stringify({files:proposal.files, source_hashes:proposal.source_hashes})});
+          const done = document.createElement('p'); done.textContent = `تم حفظ ${saved.files.length} ملف اختبار. رقم عملية التراجع: ${saved.transaction_id}. لم يتم تشغيل الاختبارات.`; panel.append(done); approve.remove();
+          toast('تم حفظ ملفات الاختبار'); await openProject(projectId);
+        } catch (error) { approve.disabled = false; approve.textContent = 'اعتماد وحفظ ملفات الاختبار'; toast(error.message); }
+      });
+      panel.append(approve);
+    } else { const warning = document.createElement('p'); warning.className = 'game-check-warning'; warning.textContent = 'لم يتم حفظ أي ملف؛ راجع التحذيرات وأعد المحاولة.'; panel.append(warning); }
+  } catch (error) { panel.textContent = `تعذّر إنشاء الاختبارات: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'إنشاء اختبارات'; }
+}
+
+async function analyzeTestOutput(projectId) {
+  const button = $('analyzeTestOutputButton');
+  const panel = $('testOutputAnalysisResult');
+  const output = $('testOutputInput').value.trim();
+  if (!output) { toast('الصق نتيجة الاختبارات أولاً'); return; }
+  button.disabled = true; button.textContent = 'يحلل النتيجة…';
+  panel.hidden = false; panel.classList.remove('failed'); panel.textContent = 'يحلل النص دون تشغيل الاختبارات…';
+  try {
+    const data = await api(`/api/projects/${projectId}/tests/analyze-results`, {
+      method: 'POST', body: JSON.stringify({output, model: $('modelSelect').value})
+    });
+    panel.replaceChildren();
+    const facts = data.facts || {};
+    const heading = document.createElement('strong');
+    heading.textContent = facts.status === 'passed' ? 'الملخص: النتيجة تبدو ناجحة' : facts.status === 'failed' ? 'الملخص: توجد حالات فشل' : 'الملخص: لم أتعرف على صيغة النتيجة';
+    panel.append(heading);
+    (facts.summaries || []).forEach(item => {
+      const row = document.createElement('p');
+      row.textContent = `${item.framework}: ${Object.entries(item.counts || {}).map(([k,v]) => `${k}=${v}`).join(' · ')}`;
+      panel.append(row);
+    });
+    const explanation = document.createElement('p'); explanation.className = 'test-analysis-explanation';
+    explanation.textContent = data.explanation || 'لم يقدم النموذج شرحاً.'; panel.append(explanation);
+    const notice = document.createElement('small'); notice.textContent = data.notice; panel.append(notice);
+    toast('اكتمل تحليل نتيجة الاختبارات');
+  } catch (error) { panel.classList.add('failed'); panel.textContent = `تعذّر تحليل النتيجة: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'تحليل النتيجة'; }
+}
+
+async function runGameCheck(projectId) {
+  const button = $('gameCheckButton');
+  const panel = $('gameCheckResult');
+  button.disabled = true; button.textContent = 'يفحص المشروع…';
+  panel.hidden = false; panel.classList.remove('failed'); panel.textContent = 'يفحص الملفات والمشاهد والمراجع دون تشغيل اللعبة…';
+  try {
+    const data = await api(`/api/projects/${projectId}/game-check`);
+    panel.replaceChildren();
+    const title = document.createElement('strong');
+    title.textContent = !data.supported ? 'لا يتوفر فحص ألعاب لهذا النوع' : (data.ok ? 'نجح الفحص البنيوي' : 'يحتاج المشروع إلى إصلاح');
+    panel.classList.toggle('failed', data.supported && !data.ok);
+    panel.append(title);
+    const list = document.createElement('div'); list.className = 'game-check-list';
+    (data.checks || []).forEach(item => {
+      const row = document.createElement('div'); row.className = `game-check-row ${item.ok ? 'pass' : 'fail'}`;
+      const mark = document.createElement('b'); mark.textContent = item.ok ? '✓' : '×';
+      const copy = document.createElement('span'); copy.textContent = `${item.name}: ${item.detail}`;
+      row.append(mark, copy); list.append(row);
+    });
+    panel.append(list);
+    (data.warnings || []).forEach(warning => { const note = document.createElement('p'); note.className = 'game-check-warning'; note.textContent = warning; panel.append(note); });
+    toast(data.ok ? 'اكتمل الفحص البنيوي' : 'الفحص كشف أموراً تحتاج مراجعة');
+  } catch (error) { panel.classList.add('failed'); panel.textContent = `تعذّر فحص المشروع: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'فحص اللعبة'; }
+}
+async function openFile(path) {
+  if (fileDirty && !confirm('لديك تغييرات غير محفوظة. هل تريد تجاهلها وفتح ملف آخر؟')) return;
+  try { const data = await api(`/api/projects/${currentProject}/files/${path.split('/').map(encodeURIComponent).join('/')}`); currentFile = path; fileDirty = false; savedFileContent = data.content; resetEditorHistory(data.content);
+    $('currentFileName').textContent = path; $('editorFindbar').hidden = true; $('fileContent').value = data.content; $('fileContent').disabled = false; $('saveFile').disabled = false; $('deleteFile').disabled = false; $('renameFile').disabled = false; $('checkCurrentFile').disabled = false; $('editorDiagnostics').hidden = true;
+    document.querySelectorAll('.file-item').forEach(b => b.classList.toggle('active', b.dataset.file === path)); updateEditorStatus();
+  } catch (error) { toast(error.message); }
+}
+async function refreshProjectFiles(projectId, preferredPath = null) {
+  const [data, folderData] = await Promise.all([
+    api(`/api/projects/${projectId}/files`), api(`/api/projects/${projectId}/folders`)
+  ]);
+  $('editorMeta').textContent = `${data.files.length} ملفات · ${folderData.folders.length} مجلدات`;
+  const folderRows = folderData.folders.map(path => `<div class="folder-item"><span>📁 ${escapeHtml(path)}</span><button class="small-btn danger-btn" type="button" data-delete-folder="${escapeHtml(path)}" aria-label="حذف المجلد ${escapeHtml(path)}">حذف فارغ</button></div>`).join('');
+  const fileRows = data.files.map(f => `<button class="file-item" data-file="${escapeHtml(f.path)}">▤ ${escapeHtml(f.path)}</button>`).join('');
+  $('fileList').innerHTML = folderRows + fileRows;
+  $('fileList').querySelectorAll('[data-file]').forEach(b => b.onclick = () => openFile(b.dataset.file));
+  $('fileList').querySelectorAll('[data-delete-folder]').forEach(b => b.onclick = () => deleteProjectFolder(projectId, b.dataset.deleteFolder));
+  const target = preferredPath && data.files.some(f => f.path === preferredPath) ? preferredPath : (data.files[0]?.path || null);
+  if (target) await openFile(target);
+  else { currentFile = null; fileDirty = false; savedFileContent = ''; resetEditorHistory(''); $('currentFileName').textContent = 'لا توجد ملفات'; $('fileContent').value = ''; $('fileContent').disabled = true; $('saveFile').disabled = true; $('deleteFile').disabled = true; $('renameFile').disabled = true; $('checkCurrentFile').disabled = true; $('editorDiagnostics').hidden = true; updateEditorStatus(); }
+}
+async function createProjectFile(projectId) {
+  if (fileDirty && !confirm('لديك تغييرات غير محفوظة. تجاهلها ومتابعة إنشاء الملف؟')) return;
+  fileDirty = false;
+  const path = prompt('اكتب مسار واسم الملف الجديد، مثال: src/helpers.py');
+  if (!path || !path.trim()) return;
+  try {
+    await api(`/api/projects/${projectId}/files/new`, {method: 'POST', body: JSON.stringify({path: path.trim(), content: ''})});
+    toast('تم إنشاء الملف الجديد');
+    await refreshProjectFiles(projectId, path.trim());
+  } catch (error) { toast(error.message); }
+}
+async function createProjectFolder(projectId) {
+  if (fileDirty && !confirm('لديك تغييرات غير محفوظة. تجاهلها ومتابعة إنشاء المجلد؟')) return;
+  fileDirty = false;
+  const path = prompt('اكتب مسار واسم المجلد، مثال: src/components');
+  if (!path || !path.trim()) return;
+  try {
+    await api(`/api/projects/${projectId}/folders`, {method: 'POST', body: JSON.stringify({path: path.trim()})});
+    toast('تم إنشاء المجلد');
+    await refreshProjectFiles(projectId);
+  } catch (error) { toast(error.message); }
+}
+
+async function deleteProjectFolder(projectId, path) {
+  if (fileDirty && !confirm('لديك تغييرات غير محفوظة. تجاهلها ومتابعة حذف المجلد؟')) return;
+  fileDirty = false;
+  if (!confirm(`حذف المجلد الفارغ فقط؟\n${path}`)) return;
+  try {
+    await api(`/api/projects/${projectId}/folders/${path.split('/').map(encodeURIComponent).join('/')}`, {method: 'DELETE'});
+    toast('تم حذف المجلد الفارغ');
+    await refreshProjectFiles(projectId);
+  } catch (error) { toast(error.message); }
+}
+
+async function deleteCurrentProjectFile(projectId) {
+  if (!currentFile) return;
+  const path = currentFile;
+  if (fileDirty && !confirm('لديك تغييرات غير محفوظة. تجاهلها ومتابعة حذف الملف؟')) return;
+  fileDirty = false;
+  if (!confirm(`هل تريد حذف الملف التالي نهائياً؟\n${path}`)) return;
+  try {
+    await api(`/api/projects/${projectId}/files/${path.split('/').map(encodeURIComponent).join('/')}`, {method: 'DELETE'});
+    toast('تم حذف الملف');
+    await refreshProjectFiles(projectId);
+  } catch (error) { toast(error.message); }
+}
+
+async function renameCurrentProjectFile(projectId) {
+  if (!currentFile) return;
+  const sourcePath = currentFile;
+  if (fileDirty && !confirm('لديك تغييرات غير محفوظة. تجاهلها ومتابعة إعادة تسمية الملف؟')) return;
+  fileDirty = false;
+  const destinationPath = prompt('اكتب الاسم أو المسار الجديد للملف:', sourcePath);
+  if (!destinationPath || !destinationPath.trim() || destinationPath.trim() === sourcePath) return;
+  if (!confirm(`تأكيد نقل/إعادة تسمية الملف؟\nمن: ${sourcePath}\nإلى: ${destinationPath.trim()}\nلن يتم استبدال أي ملف موجود.`)) return;
+  try {
+    await api(`/api/projects/${projectId}/files/rename`, {method: 'POST', body: JSON.stringify({source_path: sourcePath, destination_path: destinationPath.trim()})});
+    toast('تمت إعادة تسمية الملف');
+    await refreshProjectFiles(projectId, destinationPath.trim());
+  } catch (error) { toast(error.message); }
+}
+
+function editorLanguage(path) {
+  const ext = (String(path || '').split('.').pop() || '').toLowerCase();
+  const names = {py:'Python',js:'JavaScript',mjs:'JavaScript',cjs:'JavaScript',ts:'TypeScript',tsx:'TSX',jsx:'JSX',html:'HTML',htm:'HTML',css:'CSS',scss:'SCSS',json:'JSON',md:'Markdown',yml:'YAML',yaml:'YAML',sh:'Shell',bash:'Shell',sql:'SQL',java:'Java',kt:'Kotlin',cpp:'C++',c:'C',h:'C/C++',hpp:'C++',xml:'XML',toml:'TOML'};
+  return {ext, name:names[ext] || (ext ? ext.toUpperCase() : 'نص عادي')};
+}
+function highlightSource(source, ext) {
+  const plain = String(source || '');
+  if (!['py','js','mjs','cjs','ts','tsx','jsx','html','htm','css','scss','json','sh','bash','sql','java','kt','cpp','c','h','hpp','xml','yml','yaml','toml'].includes(ext)) return escapeHtml(plain);
+  const comments = ext === 'html' || ext === 'htm' || ext === 'xml' ? '<!--[\\s\\S]*?-->' : ext === 'css' || ext === 'scss' ? '/\\*[\\s\\S]*?\\*/' : ext === 'py' || ext === 'sh' || ext === 'bash' || ext === 'yaml' || ext === 'yml' || ext === 'toml' ? '#[^\\n]*' : ext === 'sql' ? '--[^\\n]*' : '(?:\\/\\/[^\\n]*|\\/\\*[\\s\\S]*?\\*/)';
+  const strings = "\"(?:\\\\.|[^\"\\\\])*\"|'(?:\\\\.|[^'\\\\])*'|\\x60(?:\\\\.|[^\\x60\\\\])*\\x60";
+  const tags = ext === 'html' || ext === 'htm' || ext === 'xml' ? '<\\/?[A-Za-z][^>]*>' : '(?!)';
+  const keywords = ext === 'json' ? '\\b(?:true|false|null)\\b' : '\\b(?:const|let|var|function|return|if|else|for|while|do|switch|case|break|continue|new|class|extends|import|export|from|as|async|await|try|catch|finally|throw|this|super|typeof|instanceof|in|of|def|class|lambda|yield|with|pass|raise|except|elif|and|or|not|is|None|True|False|print|public|private|static|void|int|float|double|string|bool|return|SELECT|FROM|WHERE|INSERT|UPDATE|DELETE|CREATE|TABLE|JOIN|ON|AND|OR|NOT|NULL)\\b';
+  const number = '\\b\\d+(?:\\.\\d+)?\\b';
+  const functionName = '\\b[A-Za-z_$][\\w$]*(?=\\s*\\()';
+  const pattern = new RegExp(`(${comments})|(${strings})|(${tags})|(${number})|(${keywords})|(${functionName})`, 'g');
+  let output = '', last = 0, match;
+  while ((match = pattern.exec(plain)) !== null) {
+    output += escapeHtml(plain.slice(last, match.index));
+    const cls = match[1] ? 'tok-comment' : match[2] ? 'tok-string' : match[3] ? 'tok-tag' : match[4] ? 'tok-number' : match[5] ? 'tok-keyword' : 'tok-function';
+    output += `<span class="${cls}">${escapeHtml(match[0])}</span>`;
+    last = match.index + match[0].length;
+  }
+  output += escapeHtml(plain.slice(last));
+  return output;
+}
+function highlightCode(source, ext) { return highlightSource(source, ext); }
+function editorSnapshot(value) {
+  const editor = $('fileContent');
+  return {value: String(value ?? ''), start: editor.selectionStart || 0, end: editor.selectionEnd || 0};
+}
+function resetEditorHistory(value = '') {
+  editorHistory = [{value: String(value ?? ''), start: 0, end: 0}];
+  editorHistoryIndex = 0;
+  editorHistoryLastInputType = '';
+  editorHistoryLastInputAt = 0;
+  updateEditorHistoryButtons();
+}
+function updateEditorHistoryButtons() {
+  const undo = $('editorUndo'), redo = $('editorRedo');
+  if (undo) undo.disabled = !currentFile || editorHistoryIndex <= 0;
+  if (redo) redo.disabled = !currentFile || editorHistoryIndex < 0 || editorHistoryIndex >= editorHistory.length - 1;
+}
+function recordEditorHistory(inputType = 'input') {
+  const editor = $('fileContent');
+  const snapshot = editorSnapshot(editor.value);
+  const previous = editorHistory[editorHistoryIndex];
+  if (previous && previous.value === snapshot.value) return;
+  if (editorHistoryIndex < editorHistory.length - 1) editorHistory = editorHistory.slice(0, editorHistoryIndex + 1);
+  const now = Date.now();
+  const coalescible = ['insertText', 'deleteContentBackward', 'deleteContentForward'].includes(inputType);
+  const sameTypingBurst = coalescible && inputType === editorHistoryLastInputType && now - editorHistoryLastInputAt < 750 && editorHistoryIndex === editorHistory.length - 1 && editorHistory.length > 1;
+  if (sameTypingBurst) editorHistory[editorHistoryIndex] = snapshot;
+  else {
+    editorHistory.push(snapshot);
+    editorHistoryIndex = editorHistory.length - 1;
+    if (editorHistory.length > EDITOR_HISTORY_LIMIT + 1) {
+      editorHistory.shift();
+      editorHistoryIndex = Math.max(0, editorHistoryIndex - 1);
+    }
+  }
+  editorHistoryLastInputType = inputType;
+  editorHistoryLastInputAt = now;
+  updateEditorHistoryButtons();
+}
+function notifyEditorInput(inputType = 'insertText') {
+  const editor = $('fileContent');
+  const event = new Event('input', {bubbles: true});
+  Object.defineProperty(event, 'inputType', {value: inputType});
+  editor.dispatchEvent(event);
+}
+function applyEditorHistory(direction) {
+  const nextIndex = editorHistoryIndex + direction;
+  if (nextIndex < 0 || nextIndex >= editorHistory.length) return;
+  editorHistoryIndex = nextIndex;
+  const snapshot = editorHistory[editorHistoryIndex];
+  const editor = $('fileContent');
+  editor.value = snapshot.value;
+  editor.setSelectionRange(Math.min(snapshot.start, editor.value.length), Math.min(snapshot.end, editor.value.length));
+  fileDirty = editor.value !== savedFileContent;
+  editorHistoryLastInputType = '';
+  editorHistoryLastInputAt = 0;
+  updateEditorStatus();
+  updateEditorHistoryButtons();
+  toast(direction < 0 ? 'تم التراجع عن التعديل' : 'تمت إعادة التعديل');
+}
+function undoEditor() { if (editorHistoryIndex > 0) applyEditorHistory(-1); }
+function redoEditor() { if (editorHistoryIndex >= 0 && editorHistoryIndex < editorHistory.length - 1) applyEditorHistory(1); }
+
+function updateEditorVisuals() {
+  const editor = $('fileContent');
+  if (!editor) return;
+  const value = editor.value || '';
+  const lines = value.split('\n').length;
+  $('editorGutter').textContent = Array.from({length:lines}, (_, i) => String(i + 1)).join('\n');
+  const language = editorLanguage(currentFile);
+  $('editorLanguage').textContent = currentFile ? language.name : 'نص عادي';
+  $('highlightedCode').innerHTML = highlightSource(value, language.ext);
+  $('editorHighlight').style.transform = `translate(${-editor.scrollLeft}px, ${-editor.scrollTop}px)`;
+  $('editorGutter').style.transform = `translateY(${-editor.scrollTop}px)`;
+}
+
+function updateCodeEditorVisuals() { return updateEditorVisuals(); }
+
+function updateEditorStatus() {
+  const editor = $('fileContent');
+  const value = editor.value || '';
+  updateCodeEditorVisuals();
+  const before = value.slice(0, editor.selectionStart || 0);
+  const lines = value.split('\n').length;
+  const line = before.split('\n').length;
+  const column = before.length - before.lastIndexOf('\n');
+  $('editorSaveState').textContent = !currentFile ? 'لا يوجد ملف مفتوح' : (fileDirty ? '● تغييرات غير محفوظة' : '✓ محفوظ');
+  $('editorSaveState').classList.toggle('dirty', fileDirty);
+  $('editorCursor').textContent = `السطر ${line} · العمود ${column}`;
+  $('editorCounts').textContent = `${lines} سطر · ${value.length} حرف`;
+  $('saveFile').disabled = !currentFile || !fileDirty;
+  updateEditorHistoryButtons();
+}
+
+function openEditorFind(replaceMode = false) {
+  if (!currentFile) return toast('افتح ملفاً أولاً للبحث داخله');
+  const bar = $('editorFindbar');
+  bar.hidden = false;
+  $('editorReplaceInput').hidden = !replaceMode;
+  $('editorReplaceOne').hidden = !replaceMode;
+  $('editorReplaceAll').hidden = !replaceMode;
+  const input = $('editorFindInput');
+  input.focus();
+  if ($('fileContent').selectionStart !== $('fileContent').selectionEnd) {
+    input.value = $('fileContent').value.slice($('fileContent').selectionStart, $('fileContent').selectionEnd);
+  }
+  updateEditorFindCount();
+}
+function updateEditorFindCount() {
+  const query = $('editorFindInput')?.value || '';
+  const source = $('fileContent')?.value || '';
+  if (!query) { $('editorFindCount').textContent = '0 نتيجة'; return 0; }
+  let count = 0, at = 0;
+  while ((at = source.indexOf(query, at)) !== -1) { count++; at += Math.max(1, query.length); }
+  $('editorFindCount').textContent = `${count} نتيجة`;
+  return count;
+}
+function findInEditor(direction = 1) {
+  const editor = $('fileContent'), query = $('editorFindInput').value;
+  if (!query) return toast('اكتب النص الذي تريد البحث عنه');
+  const source = editor.value;
+  const from = direction > 0 ? (editor.selectionEnd || 0) : Math.max(0, (editor.selectionStart || 0) - 1);
+  let at = direction > 0 ? source.indexOf(query, from) : source.lastIndexOf(query, from);
+  if (at < 0) {
+    at = direction > 0 ? source.indexOf(query, 0) : source.lastIndexOf(query);
+    if (at >= 0) toast('وصلت إلى نهاية الملف؛ تم بدء البحث من الطرف الآخر');
+  }
+  if (at < 0) { updateEditorFindCount(); return toast('لم يتم العثور على النص'); }
+  editor.focus(); editor.setSelectionRange(at, at + query.length);
+  const before = source.slice(0, at), line = before.split('\n').length;
+  const lineStart = before.lastIndexOf('\n') + 1;
+  const lineHeight = 12 * 1.65;
+  editor.scrollTop = Math.max(0, (line - 1) * lineHeight - editor.clientHeight / 2);
+  editor.scrollLeft = 0;
+  updateEditorStatus(); updateEditorFindCount();
+}
+function replaceEditorMatch() {
+  const editor = $('fileContent'), query = $('editorFindInput').value;
+  if (!query) return toast('اكتب النص الذي تريد استبداله');
+  const selected = editor.value.slice(editor.selectionStart, editor.selectionEnd);
+  if (selected !== query) { findInEditor(1); return; }
+  editor.setRangeText($('editorReplaceInput').value, editor.selectionStart, editor.selectionEnd, 'end');
+  notifyEditorInput('insertReplacementText'); updateEditorFindCount(); findInEditor(1);
+}
+function replaceEditorAll() {
+  const editor = $('fileContent'), query = $('editorFindInput').value;
+  if (!query) return toast('اكتب النص الذي تريد استبداله');
+  const source = editor.value, count = updateEditorFindCount();
+  if (!count) return toast('لم يتم العثور على النص');
+  if (!confirm(`سيتم استبدال ${count} نتيجة داخل الملف المفتوح. متابعة؟`)) return;
+  const replacement = $('editorReplaceInput').value;
+  editor.value = source.split(query).join(replacement);
+  notifyEditorInput('insertReplacementText'); updateEditorFindCount();
+  toast(`تم استبدال ${count} نتيجة`);
+}
+function closeEditorFind() {
+  $('editorFindbar').hidden = true;
+  $('fileContent').focus();
+}
+
+async function checkCurrentFile() {
+  if (!currentProject || !currentFile) return;
+  const button = $('checkCurrentFile');
+  const panel = $('editorDiagnostics');
+  button.disabled = true; button.textContent = 'يفحص…';
+  try {
+    const data = await api(`/api/projects/${currentProject}/files/validate`, {method: 'POST', body: JSON.stringify({path: currentFile, content: $('fileContent').value})});
+    panel.replaceChildren(); panel.hidden = false;
+    const heading = document.createElement('strong');
+    heading.textContent = data.status === 'ok' ? '✓ لم تُكتشف أخطاء صياغة' : (data.status === 'warning' ? '⚠ الفحص اكتمل مع تحذيرات' : '✕ تم العثور على أخطاء');
+    panel.className = `editor-diagnostics ${data.status}`; panel.append(heading);
+    [...(data.errors || []), ...(data.warnings || [])].forEach(item => {
+      const row = document.createElement('p'); row.textContent = `${item.path}: ${item.detail}`; panel.append(row);
+    });
+    (data.checks || []).forEach(item => {
+      const row = document.createElement('p'); row.textContent = `${item.status === 'ok' ? '✓' : (item.status === 'warning' ? '⚠' : '✕')} ${item.detail}`; panel.append(row);
+    });
+    const note = document.createElement('small'); note.textContent = data.notice; panel.append(note);
+    toast(data.status === 'error' ? 'الفحص وجد أخطاء؛ راجع التفاصيل' : 'انتهى فحص الملف');
+  } catch (error) { toast(error.message); }
+  finally { button.disabled = !currentFile; button.textContent = 'فحص الملف'; }
+}
+
+async function saveFile() {
+  if (!currentProject || !currentFile) return;
+  try {
+    await api(`/api/projects/${currentProject}/files/${currentFile.split('/').map(encodeURIComponent).join('/')}`, {method: 'PUT', body: JSON.stringify({content: $('fileContent').value})});
+    savedFileContent = $('fileContent').value; fileDirty = false; updateEditorStatus(); toast('تم حفظ الملف');
+  } catch (error) { toast(error.message); }
+}
+
+
+function renderAgentPlan(plan) {
+  $('agentPlanSummary').textContent = plan.summary;
+  const fileBox = $('agentPlanFiles'); fileBox.replaceChildren();
+  plan.files.forEach(file => {
+    const item = document.createElement('div'); item.className = 'agent-list-item';
+    const path = document.createElement('b'); path.textContent = file.path;
+    const purpose = document.createElement('span'); purpose.textContent = file.purpose || 'ملف ضمن المشروع';
+    item.append(path, purpose); fileBox.append(item);
+  });
+  const stepBox = $('agentPlanSteps'); stepBox.replaceChildren();
+  (plan.steps || []).forEach((step, index) => {
+    const item = document.createElement('div'); item.className = 'agent-list-item';
+    item.textContent = `${index + 1}. ${step}`; stepBox.append(item);
+  });
+  $('agentPlanPanel').hidden = false;
+  $('agentBuildResult').hidden = true;
+}
+async function makeAgentPlan() {
+  const projectId = $('agentProjectSelect').value;
+  const request = $('agentRequest').value.trim();
+  if (!projectId) return toast('اختر مشروعاً أولاً');
+  if (request.length < 8) return toast('اكتب وصفاً أوضح للمشروع');
+  const button = $('makeAgentPlan'); button.disabled = true; button.textContent = 'يحلل طلبك…';
+  $('agentPlanPanel').hidden = true; $('agentBuildResult').hidden = true; approvedAgentPlan = null;
+  try {
+    const data = await api('/api/agent/plan', {method: 'POST', body: JSON.stringify({project_id: projectId, request, model: $('modelSelect').value})});
+    approvedAgentPlan = {projectId, request, model: data.model, plan: data.plan};
+    renderAgentPlan(data.plan); toast(`اكتملت الخطة باستخدام ${data.model}`);
+  } catch (error) { toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'إنشاء الخطة'; }
+}
+async function buildAgentProject() {
+  if (!approvedAgentPlan) return toast('أنشئ الخطة أولاً');
+  const button = $('approveAgentBuild'); button.disabled = true; button.textContent = 'ينشئ الملفات…';
+  const result = $('agentBuildResult'); result.hidden = false; result.classList.remove('error'); result.textContent = 'يكتب الملفات ويتحقق من الصياغة دون تشغيلها…';
+  try {
+    const data = await api('/api/agent/build', {method: 'POST', body: JSON.stringify({
+      project_id: approvedAgentPlan.projectId,
+      request: approvedAgentPlan.request,
+      model: approvedAgentPlan.model,
+      approved_files: approvedAgentPlan.plan.files,
+      overwrite_existing: $('overwriteExisting').checked
+    })});
+    const security = data.security_review || {passed: false, warning_count: 0, critical_count: 0, findings: [], notice: 'لم يصل تقرير مراجعة الأمان.'};
+    const lines = [`تم حفظ ${data.files.length} ملفاً:`, ...data.files.map(path => `• ${path}`), '', 'الفحوصات الساكنة:', ...data.static_checks.map(item => `• ${item.path}: ${item.result}`), '', `مراجعة الأمان: ${security.passed ? 'اجتازت المؤشرات الحرجة' : 'لم تجتز'}`, `مؤشرات حرجة: ${security.critical_count} — تحذيرات: ${security.warning_count}`, ...security.findings.map(item => `• [${item.severity}] ${item.path}: ${item.detail}`), security.notice, '', data.notice, data.notes || ''];
+    const diffSummary = (data.changes || []).map(change => `${change.action === 'created' ? 'ملف جديد' : 'تعديل'}: ${change.path} (+${change.added_lines}/-${change.removed_lines})`);
+    result.textContent = [...lines, '', 'ملخص التغييرات:', ...diffSummary].join('\n');
+    (data.changes || []).forEach(change => {
+      const details = document.createElement('details'); details.className = 'team-output';
+      const summary = document.createElement('summary'); summary.textContent = `عرض الفروقات: ${change.path}`;
+      const diff = document.createElement('pre'); diff.textContent = change.diff_preview || 'لا توجد فروقات نصية.';
+      details.append(summary, diff);
+      if (change.diff_truncated) { const note = document.createElement('small'); note.textContent = 'تم اختصار المعاينة؛ الملف الكامل محفوظ في المشروع.'; details.append(note); }
+      result.append(details);
+    });
+    if (data.rollback_available && data.transaction_id) {
+      const undo = document.createElement('button');
+      undo.type = 'button'; undo.className = 'secondary'; undo.textContent = '↶ التراجع عن دفعة الوكيل';
+      undo.addEventListener('click', async () => {
+        if (!confirm('سيتم استرجاع الملفات التي غيّرها الوكيل فقط. إذا عدّلت أياً منها بعد البناء سيرفض النظام التراجع لحماية تعديلاتك. متابعة؟')) return;
+        undo.disabled = true; undo.textContent = 'جارٍ التراجع…';
+        try {
+          const undone = await api(`/api/projects/${approvedAgentPlan.projectId}/agent/rollback`, {method: 'POST', body: JSON.stringify({transaction_id: data.transaction_id})});
+          result.append(document.createTextNode(`\n\nتم التراجع واسترجاع ${undone.restored_files.length} ملفاً.`));
+          undo.remove(); await loadProjects(); await openProject(approvedAgentPlan.projectId); toast('تم التراجع عن تعديلات الوكيل');
+        } catch (error) { undo.disabled = false; undo.textContent = '↶ التراجع عن دفعة الوكيل'; toast(error.message); }
+      });
+      result.append(document.createElement('br'), undo);
+    }
+    await loadProjects(); await openProject(approvedAgentPlan.projectId); toast('تم بناء ملفات المشروع');
+  } catch (error) {
+    result.classList.add('error'); result.textContent = `لم يتم حفظ الملفات: ${error.message}`;
+    toast(error.message);
+  } finally { button.disabled = false; button.textContent = 'اعتماد وإنشاء الملفات'; }
+}
+
+
+function selectedAgentIds() {
+  return [...document.querySelectorAll('input[name="teamAgent"]:checked')].map(input => input.value);
+}
+
+function appendTextBlock(parent, title, content) {
+  const section = document.createElement('details');
+  section.className = 'team-output';
+  const summary = document.createElement('summary'); summary.textContent = title;
+  const body = document.createElement('pre'); body.textContent = content || 'لا توجد تفاصيل.';
+  section.append(summary, body); parent.append(section);
+}
+
+function renderTeamResult(data, target = $('teamResult')) {
+  target.replaceChildren(); target.hidden = false; target.classList.remove('error');
+  const heading = document.createElement('strong');
+  heading.textContent = `ملخص المنسق · ${data.completed_agents}/${data.total_agents} وكلاء أكملوا المهمة`;
+  const summary = document.createElement('pre'); summary.className = 'team-summary'; summary.textContent = data.summary || 'لم يرجع المنسق ملخصاً.';
+  const meta = document.createElement('p'); meta.className = 'agent-hint';
+  meta.textContent = `الحالة: ${data.status || 'غير محددة'} · النموذج: ${data.manager_model || 'غير محدد'} · عناصر الذاكرة المستخدمة: ${data.memory_items_used ?? 0}`;
+  target.append(heading, summary, meta);
+  if (data.quality_report) {
+    const report = data.quality_report;
+    const quality = document.createElement('section'); quality.className = 'agent-quality';
+    const qualityTitle = document.createElement('strong');
+    qualityTitle.textContent = `اكتمال سير العمل: ${report.completion_percent ?? 0}%`;
+    const checks = document.createElement('ul');
+    (report.checks || []).forEach(check => {
+      const item = document.createElement('li');
+      const state = check.status === 'passed' ? 'مكتمل' : check.status === 'missing' ? 'غير منفذ' : 'تحذير';
+      item.textContent = `${check.label}: ${state}`; checks.append(item);
+    });
+    quality.append(qualityTitle, checks);
+    if (report.warnings?.length) {
+      const warnings = document.createElement('p'); warnings.className = 'agent-hint';
+      warnings.textContent = report.warnings.join(' · '); quality.append(warnings);
+    }
+    const meaning = document.createElement('small'); meaning.textContent = report.meaning || ''; quality.append(meaning);
+    target.append(quality);
+  }
+  (data.outputs || []).forEach(item => {
+    const detail = `${item.status === 'completed' ? 'اكتمل' : 'تعذّر'} · ${item.model || 'نموذج غير معروف'}\n\n${item.output || item.error || ''}`;
+    appendTextBlock(target, item.name || item.agent_id, detail);
+  });
+  if (data.notice) { const note = document.createElement('p'); note.className = 'agent-hint'; note.textContent = data.notice; target.append(note); }
+}
+
+async function runAgentTeam() {
+  const task = $('teamTask').value.trim();
+  const agents = selectedAgentIds();
+  if (task.length < 8) return toast('اكتب المهمة بتفصيل أوضح');
+  if (!agents.length || agents.length > 5) return toast('اختر من وكيل واحد إلى خمسة');
+  const button = $('runAgentTeam'); button.disabled = true; button.textContent = 'الفريق يعمل بالتتابع…';
+  const target = $('teamResult'); target.hidden = false; target.classList.remove('error'); target.textContent = 'يقوم كل وكيل بتحليل المهمة، ثم يراجع المنسق النتائج…';
+  try {
+    const data = await api('/api/agents/run', {method: 'POST', body: JSON.stringify({
+      task, agents, mode: $('teamModeSelect').value, model: $('teamModelSelect').value,
+      project_id: $('teamProjectSelect').value || null
+    })});
+    renderTeamResult(data);
+    await loadAgentRuns();
+    toast(data.status === 'completed' ? 'اكتمل عمل فريق الوكلاء' : 'اكتمل جزء من عمل الفريق؛ راجع النتائج');
+  } catch (error) {
+    target.classList.add('error'); target.textContent = `تعذّر تشغيل الفريق: ${error.message}`; toast(error.message);
+  } finally { button.disabled = false; button.textContent = 'تشغيل فريق الوكلاء ✧'; }
+}
+
+async function loadAgentRuns() {
+  const list = $('agentRunList');
+  if (!list) return;
+  try {
+    const data = await api('/api/agent-runs'); list.replaceChildren();
+    if (!data.runs.length) { const empty = document.createElement('div'); empty.className = 'empty-card'; empty.textContent = 'لا توجد مهام سابقة.'; list.append(empty); return; }
+    data.runs.forEach(run => {
+      const button = document.createElement('button'); button.type = 'button'; button.className = 'agent-run-item';
+      const title = document.createElement('strong'); title.textContent = run.task;
+      const meta = document.createElement('small'); meta.textContent = `${run.status} · ${run.selected_agents.length} وكلاء · ${new Date(run.created_at).toLocaleString()}`;
+      button.append(title, meta); button.addEventListener('click', () => openAgentRun(run.id)); list.append(button);
+    });
+  } catch (error) { list.textContent = `تعذّر تحميل سجل الفريق: ${error.message}`; }
+}
+
+async function openAgentRun(runId) {
+  const target = $('agentRunDetail'); target.hidden = false; target.textContent = 'جارٍ تحميل النتيجة…';
+  try {
+    const data = await api(`/api/agent-runs/${encodeURIComponent(runId)}`);
+    const completed = (data.outputs || []).filter(x => x.status === 'completed').length;
+    const quality_report = {completed_agents: completed, total_agents: (data.outputs || []).length, completion_percent: (data.outputs || []).length ? Math.round(completed / data.outputs.length * 100) : 0, checks: [{label: 'تنفيذ الوكلاء المختارين', status: completed === (data.outputs || []).length ? 'passed' : 'warning'}], warnings: data.status === 'partial' ? ['هذه نتيجة محفوظة جزئياً؛ لا تتوفر تفاصيل حالة المنسق التاريخية.'] : [], meaning: 'نسبة الإكمال تقيس اكتمال الوكلاء فقط ولا تقيس صحة الإجابة.'};
+    renderTeamResult({summary: data.summary, outputs: data.outputs, completed_agents: completed, total_agents: (data.outputs || []).length, manager_model: data.manager_model, status: data.status, quality_report, notice: 'نتيجة محفوظة من تشغيل سابق.'}, target);
+  } catch (error) { target.classList.add('error'); target.textContent = error.message; }
+}
+
+function renderMemories(items) {
+  const list = $('memoryList'); list.replaceChildren();
+  if (!items.length) { const empty = document.createElement('div'); empty.className = 'empty-card'; empty.textContent = 'لا توجد ذكريات محفوظة بعد.'; list.append(empty); return; }
+  items.forEach(memory => {
+    const card = document.createElement('article'); card.className = 'memory-item';
+    const header = document.createElement('div'); header.className = 'memory-item-head';
+    const title = document.createElement('strong'); title.textContent = memory.title;
+    const scope = document.createElement('small'); scope.textContent = memory.scope === 'global' ? 'ذاكرة عامة' : 'ذاكرة مشروع';
+    header.append(title, scope);
+    const content = document.createElement('p'); content.textContent = memory.content;
+    const footer = document.createElement('div'); footer.className = 'memory-item-footer';
+    const tags = document.createElement('span'); tags.textContent = (memory.tags || []).join(' · ');
+    const remove = document.createElement('button'); remove.className = 'small-btn danger-btn'; remove.type = 'button'; remove.textContent = 'حذف';
+    remove.addEventListener('click', async () => {
+      if (!confirm(`هل تريد حذف الذاكرة «${memory.title}»؟`)) return;
+      try { await api(`/api/memories/${encodeURIComponent(memory.id)}`, {method: 'DELETE'}); await loadMemories(); toast('تم حذف الذاكرة'); }
+      catch (error) { toast(error.message); }
+    });
+    footer.append(tags, remove); card.append(header, content, footer); list.append(card);
+  });
+}
+
+async function loadMemories() {
+  const scope = $('memoryScope')?.value || 'global';
+  const projectId = $('memoryProjectSelect')?.value || '';
+  let url = '/api/memories';
+  if (scope === 'project' && projectId) url += `?scope=project&project_id=${encodeURIComponent(projectId)}`;
+  else if (scope === 'project') { $('memoryList').textContent = 'اختر مشروعاً لعرض ذاكرته.'; return; }
+  try { const data = await api(url); renderMemories(data.memories || []); }
+  catch (error) { $('memoryList').textContent = `تعذّر تحميل الذاكرة: ${error.message}`; }
+}
+
+async function saveMemory() {
+  const title = $('memoryTitle').value.trim(); const content = $('memoryContent').value.trim();
+  const scope = $('memoryScope').value; const projectId = $('memoryProjectSelect').value;
+  if (!title || !content) return toast('أدخل عنوان المعلومة ومحتواها');
+  if (scope === 'project' && !projectId) return toast('اختر مشروعاً لحفظ الذاكرة');
+  const button = $('saveMemory'); button.disabled = true;
+  try {
+    await api('/api/memories', {method: 'POST', body: JSON.stringify({title, content, scope, project_id: scope === 'project' ? projectId : null})});
+    $('memoryTitle').value = ''; $('memoryContent').value = ''; await loadMemories(); toast('تم حفظ المعلومة في الذاكرة');
+  } catch (error) { toast(error.message); }
+  finally { button.disabled = false; }
+}
+
+
+
+async function exportEncryptedBackup() {
+  const passphrase = $('backupPassphrase').value;
+  const button = $('exportBackup');
+  const result = $('backupExportResult');
+  if (passphrase.length < 10) return toast('كلمة المرور يجب أن تكون 10 أحرف على الأقل');
+  button.disabled = true; button.textContent = 'جارٍ إنشاء نسخة مشفّرة…';
+  result.hidden = false; result.classList.remove('error'); result.textContent = 'يتم أخذ لقطة متناسقة من قاعدة البيانات وتجهيز ملفات المشاريع وتشفيرها…';
+  try {
+    const response = await fetch('/api/backup/export', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({passphrase})
+    });
+    if (!response.ok) { const error = await response.json().catch(() => ({})); throw new Error(error.detail || `HTTP ${response.status}`); }
+    const blob = await response.blob();
+    const disposition = response.headers.get('Content-Disposition') || '';
+    const match = disposition.match(/filename="?([^";]+)"?/i);
+    const filename = match?.[1] || 'salih_ai_backup.sai';
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a'); link.href = url; link.download = filename;
+    document.body.append(link); link.click(); link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+    result.textContent = `تم إنشاء النسخة المشفّرة بنجاح (${(blob.size / 1024 / 1024).toFixed(2)} MB). احتفظ بكلمة المرور والملف في مكان آمن.`;
+    $('backupPassphrase').value = '';
+    toast('تم تنزيل النسخة الاحتياطية المشفّرة');
+  } catch (error) { result.classList.add('error'); result.textContent = `تعذّر إنشاء النسخة: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'إنشاء وتنزيل النسخة'; }
+}
+
+async function restoreEncryptedBackup() {
+  const file = $('restoreFile').files?.[0];
+  const passphrase = $('restorePassphrase').value;
+  const confirmed = $('restoreConfirm').checked;
+  const button = $('restoreBackup');
+  const result = $('backupRestoreResult');
+  if (!file) return toast('اختر ملف النسخة أولاً');
+  if (passphrase.length < 10) return toast('أدخل كلمة المرور الصحيحة');
+  if (!confirmed) return toast('أكد فهمك أن الاستعادة ستستبدل البيانات الحالية');
+  if (!confirm('سيتم استبدال المحادثات والذاكرة والمشاريع الحالية. هل أنشأت نسخة احتياطية من بياناتك الحالية وتريد المتابعة؟')) return;
+  const form = new FormData(); form.append('file', file, file.name); form.append('passphrase', passphrase); form.append('confirm_restore', 'true');
+  button.disabled = true; button.textContent = 'يتحقق ويستعيد البيانات…';
+  result.hidden = false; result.classList.remove('error'); result.textContent = 'يتم فك التشفير والتحقق من سلامة قاعدة البيانات والملفات قبل الاستبدال…';
+  try {
+    const response = await fetch('/api/backup/restore', {method: 'POST', body: form});
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.detail || `HTTP ${response.status}`);
+    result.textContent = `تمت الاستعادة بنجاح. الملفات المستعادة: ${data.workspace_files}. سيتم تحديث الصفحة لإظهار البيانات الجديدة.`;
+    $('restorePassphrase').value = '';
+    toast('اكتملت الاستعادة؛ يتم تحديث SALIH AI');
+    setTimeout(() => window.location.reload(), 1100);
+  } catch (error) { result.classList.add('error'); result.textContent = `تعذّرت الاستعادة: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'التحقق ثم الاستعادة'; }
+}
+
+async function refreshSyncVaultStatus() {
+  const target = $('syncVaultStatus');
+  if (!target) return;
+  target.textContent = 'جارٍ فحص خزنة المزامنة…';
+  try {
+    const data = await api('/api/sync/vault');
+    target.textContent = data.exists
+      ? `توجد نسخة مشفّرة · الإصدار ${data.revision} · ${(data.size_bytes / 1024 / 1024).toFixed(2)} MB · ${data.updated_at}`
+      : 'الخزنة فارغة لهذا الحساب؛ لم يتم رفع نسخة بعد.';
+  } catch (error) { target.textContent = `تعذّر فحص الخزنة: ${error.message}`; }
+}
+
+async function pushEncryptedSyncVault() {
+  const passphrase = $('backupPassphrase').value;
+  const button = $('pushSyncVault');
+  const result = $('syncVaultResult');
+  if (passphrase.length < 10) return toast('أدخل كلمة مرور النسخة في حقل كلمة المرور أعلاه (10 أحرف على الأقل)');
+  if (!confirm('سيتم إنشاء لقطة كاملة مشفّرة ورفعها إلى خادم SALIH AI. إذا كانت هناك نسخة أحدث فسيتم رفض الرفع بدلاً من الكتابة فوقها. متابعة؟')) return;
+  button.disabled = true; button.textContent = 'جارٍ إنشاء ورفع النسخة…';
+  result.hidden = false; result.classList.remove('error'); result.textContent = 'يتم إنشاء نسخة AES-256-GCM ثم إرسال الملف المشفّر فقط إلى الخزنة…';
+  try {
+    const statusResponse = await fetch('/api/sync/vault');
+    const status = await statusResponse.json().catch(() => ({}));
+    if (!statusResponse.ok) throw new Error(status.detail || `HTTP ${statusResponse.status}`);
+    const exportResponse = await fetch('/api/backup/export', {
+      method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({passphrase})
+    });
+    if (!exportResponse.ok) { const error = await exportResponse.json().catch(() => ({})); throw new Error(error.detail || `HTTP ${exportResponse.status}`); }
+    const encryptedBlob = await exportResponse.blob();
+    const uploadResponse = await fetch('/api/sync/vault', {
+      method: 'PUT', headers: {'Content-Type': 'application/octet-stream', 'If-Match': String(status.revision)}, body: encryptedBlob
+    });
+    const uploaded = await uploadResponse.json().catch(() => ({}));
+    if (!uploadResponse.ok) throw new Error(uploaded.detail || `HTTP ${uploadResponse.status}`);
+    result.textContent = `تم رفع النسخة المشفّرة بنجاح. رقم النسخة ${uploaded.revision}، الحجم ${(uploaded.size_bytes / 1024 / 1024).toFixed(2)} MB. احتفظ بكلمة المرور نفسها لاستعادتها من جهاز آخر.`;
+    $('backupPassphrase').value = '';
+    await refreshSyncVaultStatus(); toast('تم تحديث خزنة المزامنة المشفّرة');
+  } catch (error) { result.classList.add('error'); result.textContent = `تعذّر رفع النسخة: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'إنشاء نسخة ورفعها'; }
+}
+
+async function pullEncryptedSyncVault() {
+  const button = $('pullSyncVault');
+  const result = $('syncVaultResult');
+  button.disabled = true; button.textContent = 'جارٍ تنزيل النسخة…';
+  result.hidden = false; result.classList.remove('error'); result.textContent = 'يتم تنزيل الملف المشفّر فقط. لن تتغير بياناتك الحالية حتى تنفذ الاستعادة بنفسك.';
+  try {
+    const response = await fetch('/api/sync/vault/download');
+    if (!response.ok) { const error = await response.json().catch(() => ({})); throw new Error(error.detail || `HTTP ${response.status}`); }
+    const blob = await response.blob();
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a'); link.href = url; link.download = 'salih_ai_sync_vault.sai';
+    document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 1500);
+    result.textContent = `تم تنزيل النسخة المشفّرة (${(blob.size / 1024 / 1024).toFixed(2)} MB). لاستعادتها، اختر الملف في قسم الاستعادة وأدخل كلمة مرور التشفير ثم أكد الاستبدال.`;
+    toast('تم تنزيل النسخة من خزنتك');
+  } catch (error) { result.classList.add('error'); result.textContent = `تعذّر تنزيل النسخة: ${error.message}`; toast(error.message); }
+  finally { button.disabled = false; button.textContent = 'تنزيل نسخة الخزنة'; }
+}
+
+function clearPendingAttachments() {
+  pendingAttachments.forEach(file => { if (file._previewUrl) URL.revokeObjectURL(file._previewUrl); });
+  pendingAttachments = []; $('attachmentInput').value = ''; $('attachmentPreview').replaceChildren(); $('attachmentPreview').hidden = true;
+}
+function updateAttachmentPreview() {
+  const panel = $('attachmentPreview'); panel.replaceChildren(); panel.hidden = pendingAttachments.length === 0;
+  pendingAttachments.forEach((file, index) => {
+    const chip = document.createElement('div'); chip.className = 'attachment-preview-item';
+    if (file.type.startsWith('image/')) { const image = document.createElement('img'); image.src = file._previewUrl || (file._previewUrl = URL.createObjectURL(file)); image.alt = file.name; chip.append(image); }
+    const name = document.createElement('span'); name.textContent = file.name; chip.append(name);
+    const remove = document.createElement('button'); remove.type = 'button'; remove.textContent = '×'; remove.title = 'إزالة المرفق'; remove.onclick = () => { if (file._previewUrl) URL.revokeObjectURL(file._previewUrl); pendingAttachments.splice(index, 1); updateAttachmentPreview(); }; chip.append(remove); panel.append(chip);
+  });
+}
+async function toggleAudioRecording() {
+  const button = $('recordAudio');
+  if (mediaRecorder && mediaRecorder.state === 'recording') { mediaRecorder.stop(); button.disabled = true; button.textContent = 'جارٍ تجهيز التسجيل…'; return; }
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return toast('تسجيل الصوت غير مدعوم في هذا المتصفح. استخدم زر 🎙 للإملاء الصوتي.');
+  try {
+    mediaStream = await navigator.mediaDevices.getUserMedia({audio: true}); audioChunks = [];
+    const preferred = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4'].find(type => MediaRecorder.isTypeSupported?.(type));
+    mediaRecorder = new MediaRecorder(mediaStream, preferred ? {mimeType: preferred} : undefined);
+    mediaRecorder.ondataavailable = event => { if (event.data?.size) audioChunks.push(event.data); };
+    mediaRecorder.onstop = async () => {
+      const blob = new Blob(audioChunks, {type: mediaRecorder.mimeType || 'audio/webm'});
+      const extension = blob.type.includes('mp4') ? 'm4a' : 'webm';
+      const form = new FormData(); form.append('file', blob, `salih-recording.${extension}`); form.append('language', $('transcriptionLanguage').value);
+      try { const data = await apiMultipart('/api/audio/transcribe', form); $('messageInput').value = `${$('messageInput').value}${$('messageInput').value ? ' ' : ''}${data.text}`; $('messageInput').focus(); toast(`تم تحويل الصوت${data.language ? ` (${data.language})` : ''}`); }
+      catch (error) { toast(error.message); }
+      finally { mediaStream?.getTracks().forEach(track => track.stop()); mediaStream = null; mediaRecorder = null; audioChunks = []; button.disabled = false; button.textContent = '● تسجيل صوت'; }
+    };
+    mediaRecorder.start(); button.textContent = '■ إيقاف التسجيل'; toast('التسجيل يعمل؛ اضغط مجدداً لإيقافه.');
+  } catch (error) { toast('لم أستطع الوصول إلى الميكروفون. تحقق من إذن المتصفح.'); }
+}
+
+$('sendButton').addEventListener('click', sendMessage);
+$('attachmentInput').addEventListener('change', event => {
+  const selected = [...event.target.files];
+  if (pendingAttachments.length + selected.length > 5) { toast('الحد الأقصى خمسة مرفقات'); event.target.value = ''; return; }
+  pendingAttachments.push(...selected); updateAttachmentPreview();
+});
+$('recordAudio').onclick = toggleAudioRecording;
+$('messageInput').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMessage(); } });
+$('messageInput').addEventListener('input', e => { e.target.style.height = 'auto'; e.target.style.height = `${Math.min(e.target.scrollHeight,180)}px`; });
+$('newChat').onclick = createNewChat;
+$('exportConversation').onclick = async () => {
+  if (!currentConversation) return toast('افتح محادثة أولاً لتصديرها');
+  const button = $('exportConversation');
+  button.disabled = true;
+  const original = button.textContent;
+  button.textContent = 'جارٍ التصدير…';
+  try {
+    const response = await fetch(`/api/conversations/${encodeURIComponent(currentConversation)}/export`);
+    if (!response.ok) {
+      const data = await response.json().catch(() => ({}));
+      throw new Error(data.detail || `HTTP ${response.status}`);
+    }
+    const blob = await response.blob();
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = `salih-ai-conversation-${currentConversation.slice(0, 8)}.md`;
+    document.body.append(anchor); anchor.click(); anchor.remove(); URL.revokeObjectURL(url);
+    toast('تم تصدير المحادثة بصيغة Markdown');
+  } catch (error) { toast(error.message || 'تعذّر تصدير المحادثة'); }
+  finally { button.disabled = !currentConversation; button.textContent = original; }
+};
+
+$('refreshStatus').onclick = refreshHealth;
+$('reloadModels').onclick = loadModels;
+$('runDiagnostics').onclick = async () => {
+  const button = $('runDiagnostics'); button.disabled = true; button.textContent = 'يفحص…';
+  try {
+    const data = await api('/api/diagnostics');
+    const lines = data.checks.map(item => `${item.status === 'ok' ? '✓' : (item.status === 'error' ? '✕' : '⚠')} ${item.detail}`);
+    alert(`تشخيص SALIH AI ${data.version}\nPython ${data.runtime.python} · SQLite ${data.runtime.sqlite}\n\n${lines.join('\n')}\n\nالأخطاء: ${data.summary.errors} · التحذيرات: ${data.summary.warnings}`);
+  } catch (error) { toast(`تعذّر فحص النظام: ${error.message}`); }
+  finally { button.disabled = false; button.textContent = 'فحص النظام'; }
+};
+$('webSearchToggle').onclick = () => { webSearchEnabled = !webSearchEnabled; updateWebSearchToggle(); toast(webSearchEnabled ? 'سيبحث SALIH AI قبل الإجابة' : 'تم إيقاف البحث المباشر'); };
+$('menuToggle').onclick = () => $('sidebar').classList.toggle('open');
+$('saveFile').onclick = saveFile;
+$('editorUndo').onclick = undoEditor;
+$('editorRedo').onclick = redoEditor;
+$('checkCurrentFile').onclick = checkCurrentFile;
+$('editorFindNext').addEventListener('click', () => findInEditor(1));
+$('editorFindPrev').addEventListener('click', () => findInEditor(-1));
+$('editorReplaceOne').addEventListener('click', replaceEditorMatch);
+$('editorReplaceAll').addEventListener('click', replaceEditorAll);
+$('editorFindClose').addEventListener('click', closeEditorFind);
+$('editorFindInput').addEventListener('input', updateEditorFindCount);
+$('editorFindInput').addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); findInEditor(event.shiftKey ? -1 : 1); } if (event.key === 'Escape') closeEditorFind(); });
+$('editorReplaceInput').addEventListener('keydown', event => { if (event.key === 'Enter') replaceEditorMatch(); if (event.key === 'Escape') closeEditorFind(); });
+window.addEventListener('keydown', event => {
+  if (!(event.ctrlKey || event.metaKey) || !currentFile || $('projectEditor').hidden) return;
+  const key = event.key.toLowerCase();
+  if (key === 'f' || key === 'h') { event.preventDefault(); openEditorFind(key === 'h'); }
+});
+$('fileContent').addEventListener('input', event => { fileDirty = $('fileContent').value !== savedFileContent; recordEditorHistory(event.inputType || 'input'); updateEditorStatus(); });
+$('fileContent').addEventListener('click', updateEditorStatus);
+$('fileContent').addEventListener('keyup', updateEditorStatus);
+$('fileContent').addEventListener('select', updateEditorStatus);
+$('fileContent').addEventListener('scroll', updateEditorVisuals, {passive:true});
+$('fileContent').addEventListener('keydown', event => {
+  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 's') { event.preventDefault(); saveFile(); return; }
+  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'z') { event.preventDefault(); if (event.shiftKey) redoEditor(); else undoEditor(); return; }
+  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'y') { event.preventDefault(); redoEditor(); return; }
+  if (event.key === 'Tab') {
+    event.preventDefault();
+    const editor = event.currentTarget; const start = editor.selectionStart; const end = editor.selectionEnd;
+    editor.setRangeText('    ', start, end, 'end'); notifyEditorInput('insertText'); return;
+  }
+  const editor = event.currentTarget;
+  const pairs = {'(' : ')', '[' : ']', '{' : '}', '\"' : '\"', "'" : "'", '`' : '`'};
+  const start = editor.selectionStart, end = editor.selectionEnd;
+  if (event.key.length === 1 && pairs[event.key] && start === end) {
+    event.preventDefault();
+    const close = pairs[event.key];
+    editor.setRangeText(event.key + close, start, end, 'select');
+    editor.setSelectionRange(start + 1, start + 1);
+    notifyEditorInput('insertText'); return;
+  }
+  if ([')', ']', '}', '"', "'", '`'].includes(event.key) && start === end && editor.value[start] === event.key) {
+    event.preventDefault(); editor.setSelectionRange(start + 1, start + 1); updateEditorStatus(); return;
+  }
+  if (event.key === 'Enter' && start === end) {
+    const before = editor.value.slice(0, start);
+    const line = before.slice(before.lastIndexOf('\n') + 1);
+    const indent = (line.match(/^\s*/) || [''])[0];
+    const extra = /[({\[]\s*$/.test(line) ? '    ' : '';
+    event.preventDefault(); editor.setRangeText('\n' + indent + extra, start, end, 'end');
+    notifyEditorInput('insertLineBreak');
+  }
+});
+window.addEventListener('beforeunload', event => { if (fileDirty) { event.preventDefault(); event.returnValue = ''; } });
+$('makeAgentPlan').onclick = makeAgentPlan;
+$('approveAgentBuild').onclick = buildAgentProject;
+$('agentRequest').addEventListener('input', () => { if (approvedAgentPlan) { approvedAgentPlan = null; $('agentPlanPanel').hidden = true; toast('تغيّر الطلب؛ أنشئ خطة جديدة قبل البناء'); } });
+$('agentProjectSelect').addEventListener('change', () => { approvedAgentPlan = null; $('agentPlanPanel').hidden = true; });
+$('runAgentTeam').onclick = runAgentTeam;
+$('refreshAgentRuns').onclick = loadAgentRuns;
+$('saveMemory').onclick = saveMemory;
+$('exportBackup').onclick = exportEncryptedBackup;
+$('restoreBackup').onclick = restoreEncryptedBackup;
+if ($('refreshSyncVault')) $('refreshSyncVault').onclick = refreshSyncVaultStatus;
+if ($('pushSyncVault')) $('pushSyncVault').onclick = pushEncryptedSyncVault;
+if ($('pullSyncVault')) $('pullSyncVault').onclick = pullEncryptedSyncVault;
+$('refreshMemories').onclick = loadMemories;
+$('memoryScope').addEventListener('change', () => { $('memoryProjectWrap').hidden = $('memoryScope').value !== 'project'; loadMemories(); });
+$('memoryProjectSelect').addEventListener('change', loadMemories);
+document.querySelectorAll('.nav-tab').forEach(b => b.onclick = () => showView(b.dataset.view));
+document.querySelectorAll('.create-project').forEach(b => b.onclick = () => createProject(b.dataset.template));
+bindSuggestions();
+$('voiceInput').onclick = () => {
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SpeechRecognition) return toast('الإملاء الصوتي غير مدعوم هنا. جرّب Chrome.');
+  const recognition = new SpeechRecognition(); recognition.lang = 'ar-SA'; recognition.interimResults = false;
+  recognition.onresult = e => { $('messageInput').value += ($('messageInput').value ? ' ' : '') + e.results[0][0].transcript; $('messageInput').focus(); };
+  recognition.onerror = () => toast('تعذّر التقاط الصوت'); recognition.start(); toast('تحدث الآن…');
+};
+
+async function bootApplication() {
+  $('appShell').hidden = false;
+  $('authGate').hidden = true;
+  try {
+    const status = await api('/api/auth/status');
+    if (status.enabled) {
+      const profile = await api('/api/auth/me');
+      currentAccount = profile.account;
+      $('ownerLogout').hidden = false;
+      $('ownerLogout').textContent = `خروج · ${currentAccount.display_name}`;
+      $('manageAccounts').hidden = currentAccount.role !== 'admin';
+    } else {
+      currentAccount = null; $('ownerLogout').hidden = true; $('manageAccounts').hidden = true;
+    }
+  } catch (error) {
+    currentAccount = null; $('manageAccounts').hidden = true;
+  }
+  updateWebSearchToggle(); await refreshHealth(); await loadModels(); await loadConversations(); await loadProjects(); await refreshSyncVaultStatus();
+}
+
+async function initializeAuthentication() {
+  try {
+    const status = await api('/api/auth/status');
+    if (!status.enabled) { $('ownerLogout').hidden = true; return bootApplication(); }
+    if (status.authenticated) return bootApplication();
+    $('appShell').hidden = true; $('authGate').hidden = false;
+    const setup = status.setup_required;
+    $('authForm').hidden = false;
+    $('authTitle').textContent = setup ? 'إنشاء حساب المدير' : 'تسجيل الدخول';
+    $('authDescription').textContent = setup ? 'أنشئ حساب المدير الأول. بعد ذلك يمكنك إنشاء حسابات مستقلة للمستخدمين.' : 'أدخل اسم المستخدم وكلمة المرور لفتح مساحتك الخاصة.';
+    $('authDisplayNameWrap').hidden = !setup;
+    $('authConfirmWrap').hidden = !setup;
+    $('authUsername').autocomplete = setup ? 'username' : 'username';
+    $('authPassword').autocomplete = setup ? 'new-password' : 'current-password';
+    $('authSubmit').textContent = setup ? 'إنشاء حساب المدير' : 'تسجيل الدخول';
+    $('authForm').dataset.mode = setup ? 'setup' : 'login';
+  } catch (error) {
+    $('appShell').hidden = true; $('authGate').hidden = false;
+    $('authTitle').textContent = 'الخادم غير متاح';
+    $('authDescription').textContent = 'تعذّر الوصول إلى SALIH AI. شغّل الخادم ثم أعد تحميل الصفحة.';
+    $('authForm').hidden = true;
+    $('authError').hidden = false; $('authError').textContent = error.message;
+  }
+}
+
+$('authForm').addEventListener('submit', async event => {
+  event.preventDefault();
+  const mode = $('authForm').dataset.mode || 'login';
+  const password = $('authPassword').value;
+  if (password.length < 12) { $('authError').hidden = false; $('authError').textContent = 'كلمة المرور يجب أن تحتوي 12 حرفاً على الأقل.'; return; }
+  if (mode === 'setup' && password !== $('authPasswordConfirm').value) { $('authError').hidden = false; $('authError').textContent = 'كلمتا المرور غير متطابقتين.'; return; }
+  if (mode === 'setup' && $('authDisplayName').value.trim().length < 2) { $('authError').hidden = false; $('authError').textContent = 'اكتب الاسم الظاهر.'; return; }
+  $('authSubmit').disabled = true; $('authError').hidden = true;
+  const payload = {username:$('authUsername').value.trim(), password};
+  if (mode === 'setup') payload.display_name = $('authDisplayName').value.trim();
+  try {
+    await api(`/api/auth/${mode}`, {method:'POST', body:JSON.stringify(payload)});
+    $('authPassword').value = ''; $('authPasswordConfirm').value = '';
+    toast(mode === 'setup' ? 'تم إنشاء حساب المدير' : 'تم تسجيل الدخول');
+    await bootApplication();
+  } catch (error) { $('authError').hidden = false; $('authError').textContent = error.message; }
+  finally { $('authSubmit').disabled = false; }
+});
+
+$('ownerLogout').addEventListener('click', async () => {
+  try { await api('/api/auth/logout', {method:'POST', body:JSON.stringify({})}); window.location.reload(); }
+  catch (error) { toast(error.message); }
+});
+
+async function refreshAccountList() {
+  const host = $('accountList');
+  host.textContent = 'جارٍ تحميل الحسابات…';
+  try {
+    const data = await api('/api/accounts');
+    host.replaceChildren();
+    if (!data.accounts.length) { host.textContent = 'لا توجد حسابات.'; return; }
+    for (const account of data.accounts) {
+      const row = document.createElement('div'); row.className = 'account-row';
+      const info = document.createElement('div'); info.className = 'account-info';
+      const name = document.createElement('strong'); name.textContent = account.display_name;
+      const meta = document.createElement('small'); meta.textContent = `${account.username} · ${account.role === 'admin' ? 'مدير' : 'مستخدم'} · ${account.active ? 'نشط' : 'معطّل'}`;
+      info.append(name, meta); row.append(info);
+      if (account.role !== 'admin' && account.id !== currentAccount?.id) {
+        const toggle = document.createElement('button'); toggle.className = 'small-btn'; toggle.type = 'button'; toggle.textContent = account.active ? 'تعطيل' : 'تفعيل';
+        toggle.addEventListener('click', async () => {
+          try { await api(`/api/accounts/${account.id}/status`, {method:'PATCH', body:JSON.stringify({active:!account.active})}); await refreshAccountList(); }
+          catch (error) { toast(error.message); }
+        }); row.append(toggle);
+        const reset = document.createElement('button'); reset.className = 'small-btn'; reset.type = 'button'; reset.textContent = 'تغيير كلمة المرور';
+        reset.addEventListener('click', async () => {
+          const next = window.prompt('اكتب كلمة مرور جديدة (12 حرفاً على الأقل):');
+          if (!next) return;
+          try { await api(`/api/accounts/${account.id}/reset-password`, {method:'POST', body:JSON.stringify({password:next})}); toast('تم تغيير كلمة المرور وإنهاء الجلسات القديمة'); }
+          catch (error) { toast(error.message); }
+        }); row.append(reset);
+      }
+      host.append(row);
+    }
+  } catch (error) { host.textContent = error.message; }
+}
+
+$('manageAccounts').addEventListener('click', async () => {
+  $('accountModal').hidden = false; await refreshAccountList();
+});
+$('closeAccountModal').addEventListener('click', () => $('accountModal').hidden = true);
+$('accountModal').addEventListener('click', event => { if (event.target === $('accountModal')) $('accountModal').hidden = true; });
+$('newAccountForm').addEventListener('submit', async event => {
+  event.preventDefault(); $('accountFormError').hidden = true; $('createAccountButton').disabled = true;
+  try {
+    await api('/api/accounts', {method:'POST', body:JSON.stringify({
+      display_name:$('newAccountName').value.trim(), username:$('newAccountUsername').value.trim(), password:$('newAccountPassword').value
+    })});
+    $('newAccountForm').reset(); toast('تم إنشاء الحساب ومساحته الخاصة'); await refreshAccountList();
+  } catch (error) { $('accountFormError').hidden = false; $('accountFormError').textContent = error.message; }
+  finally { $('createAccountButton').disabled = false; }
+});
+
+(async function init() { await initializeAuthentication(); })();
+
+
+// Progressive Web App installation: API and model inference still require the host server.
+let deferredInstallPrompt = null;
+const installButton = $('installApp');
+window.addEventListener('beforeinstallprompt', event => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  if (installButton) installButton.hidden = false;
+});
+if (installButton) installButton.addEventListener('click', async () => {
+  if (!deferredInstallPrompt) return toast('من قائمة المتصفح اختر إضافة إلى الشاشة الرئيسية أو تثبيت التطبيق');
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt = null;
+  installButton.hidden = true;
+});
+window.addEventListener('appinstalled', () => {
+  if (installButton) installButton.hidden = true;
+  toast('تم تثبيت SALIH AI على الجهاز');
+});
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+
+
+// Browser speech playback for the latest assistant response.
+// This uses the device/browser speech engine; it does not upload conversation text.
+let activeSpeechUtterance = null;
+function latestAssistantText() {
+  const nodes = [...document.querySelectorAll('#messages article.message.assistant .bubble')];
+  if (!nodes.length) return '';
+  const node = nodes[nodes.length - 1];
+  return (node.innerText || node.textContent || '').trim();
+}
+function detectSpeechLanguage(text) {
+  if (/[\u0600-\u06FF]/.test(text)) return 'ar';
+  if (/[ğüşöçıİĞÜŞÖÇ]/.test(text)) return 'tr';
+  return 'en';
+}
+function speakLatestReply() {
+  if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+    toast('المتصفح لا يدعم قراءة النص بصوت. جرّب Chrome أو حدّث المتصفح.');
+    return;
+  }
+  const text = latestAssistantText();
+  if (!text) { toast('ما في رد من SALIH AI لقراءته بعد'); return; }
+  window.speechSynthesis.cancel();
+  const utterance = new SpeechSynthesisUtterance(text.slice(0, 18000));
+  const lang = detectSpeechLanguage(text);
+  utterance.lang = lang === 'ar' ? 'ar-SA' : (lang === 'tr' ? 'tr-TR' : 'en-US');
+  const voices = window.speechSynthesis.getVoices();
+  const preferred = voices.find(v => v.lang.toLowerCase().startsWith(lang));
+  if (preferred) utterance.voice = preferred;
+  utterance.rate = 0.96;
+  utterance.pitch = 1;
+  activeSpeechUtterance = utterance;
+  $('speakLastReply').disabled = true;
+  $('stopSpeaking').disabled = false;
+  utterance.onend = utterance.onerror = () => {
+    activeSpeechUtterance = null;
+    $('speakLastReply').disabled = false;
+    $('stopSpeaking').disabled = true;
+  };
+  window.speechSynthesis.speak(utterance);
+}
+function stopReplySpeech() {
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  activeSpeechUtterance = null;
+  if ($('speakLastReply')) $('speakLastReply').disabled = false;
+  if ($('stopSpeaking')) $('stopSpeaking').disabled = true;
+}
+if ($('speakLastReply')) $('speakLastReply').addEventListener('click', speakLatestReply);
+if ($('stopSpeaking')) $('stopSpeaking').addEventListener('click', stopReplySpeech);
+window.addEventListener('beforeunload', stopReplySpeech);
+
+
+</script>
+</body>
+</html>
