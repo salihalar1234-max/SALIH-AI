@@ -1,0 +1,3 @@
+# Optional offline speech transcription. First model run downloads model weights unless already cached.
+# For small devices, start with the tiny model; larger models need more RAM and processing power.
+faster-whisper>=1.1,<2.0

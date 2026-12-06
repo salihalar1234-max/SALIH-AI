@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional keyless web metasearch. Install on platforms that support its dependencies.
+ddgs>=9.16.1,<10
